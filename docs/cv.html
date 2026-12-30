@@ -1,0 +1,719 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Personal CV of Lasse Hamer Hedeby — Senior Automation Engineer &amp; Enterprise OT Architect with 20+ years in Siemens SIMATIC/SIMOTION, IEC 62443 OT security, UNS, PackML, and CMSE® machine safety.">
+    <meta name="author" content="Lasse Hamer Hedeby">
+    <meta name="theme-color" content="#0b1320" id="theme-color-meta">
+    <link rel="canonical" href="https://hedeby.net/cv.html">
+
+    <!-- Open Graph / Social Preview -->
+    <meta property="og:type" content="profile">
+    <meta property="og:url" content="https://hedeby.net/cv.html">
+    <meta property="og:title" content="CV — Lasse Hamer Hedeby | Senior Automation Engineer &amp; Enterprise OT Architect">
+    <meta property="og:description" content="Curriculum Vitae of Lasse Hamer Hedeby: career timeline, technical competencies, enterprise OT deliverables, and certifications.">
+
+    <title>CV — Lasse Hamer Hedeby | Senior Automation Engineer &amp; Enterprise OT Architect</title>
+
+    <!-- Prevent flash of wrong theme before CSS renders -->
+    <script>
+        (function () {
+            try {
+                var stored = localStorage.getItem('hedeby-theme');
+                var prefersLight = window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches;
+                var theme = stored || (prefersLight ? 'light' : 'dark');
+                document.documentElement.setAttribute('data-theme', theme);
+                var meta = document.getElementById('theme-color-meta');
+                if (meta) meta.setAttribute('content', theme === 'light' ? '#f8fafc' : '#0b1320');
+            } catch (e) {}
+        })();
+    </script>
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="assets/favicon.ico" />
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="page-cv">
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <!-- Navigation Bar -->
+    <header class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="nav-logo">
+                <span class="logo-accent">&lt;</span>Lasse Hedeby<span class="logo-accent">/&gt;</span>
+            </a>
+
+            <nav class="nav-menu" id="nav-menu" aria-label="CV navigation">
+                <a href="index.html" class="nav-link"><i class="fa-solid fa-arrow-left"></i> Projects</a>
+                <a href="#summary" class="nav-link">Summary</a>
+                <a href="#competencies" class="nav-link">Competencies</a>
+                <a href="#deliverables" class="nav-link">Deliverables</a>
+                <a href="#experience" class="nav-link">Experience</a>
+                <a href="#certifications" class="nav-link">Certifications</a>
+            </nav>
+
+            <div class="nav-controls">
+                <button
+                    type="button"
+                    class="theme-toggle"
+                    id="theme-toggle"
+                    aria-label="Switch to light mode"
+                    aria-pressed="false"
+                    title="Toggle light / dark mode"
+                >
+                    <span class="theme-toggle-track" aria-hidden="true">
+                        <i class="fa-solid fa-moon theme-icon-moon"></i>
+                        <i class="fa-solid fa-sun theme-icon-sun"></i>
+                    </span>
+                    <span class="theme-toggle-label" id="theme-toggle-label">Dark</span>
+                </button>
+
+                <button
+                    type="button"
+                    class="mobile-toggle"
+                    id="mobile-toggle"
+                    aria-label="Toggle navigation"
+                    aria-expanded="false"
+                    aria-controls="nav-menu"
+                >
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main id="main-content">
+        <!-- CV Header / Hero -->
+        <section class="hero cv-hero" id="summary">
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <div class="cv-breadcrumb">
+                        <a href="index.html"><i class="fa-solid fa-arrow-left"></i> Back to hedeby.net</a>
+                        <span aria-hidden="true">/</span>
+                        <span>Curriculum Vitae</span>
+                    </div>
+                    <h1 class="hero-title">Lasse Hamer Hedeby</h1>
+                    <h2 class="hero-subtitle">Senior Automation Engineer &amp; Enterprise OT Architect</h2>
+                    <p class="hero-description">
+                        Bridging executive business strategy with executable plant-floor architectures. Specialist in Siemens SIMATIC &amp; SIMOTION, Beckhoff Automation, IEC 62443 OT Cybersecurity, Unified Namespace (UNS), and OMAC PackML standardization with 20+ years of enterprise manufacturing experience — now pioneering safe, standards-compliant Agentic AI workflows for industrial automation.
+                    </p>
+
+                    <div class="cv-meta-bar">
+                        <span><i class="fa-solid fa-location-dot"></i> Denmark</span>
+                        <a href="mailto:lasse@hedeby.net"><i class="fa-solid fa-envelope"></i> lasse@hedeby.net</a>
+                        <a href="tel:+4551925089"><i class="fa-solid fa-phone"></i> +45 5192 5089</a>
+                        <a href="https://linkedin.com/in/lasse-hamer-hedeby" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-linkedin"></i> linkedin.com/in/lasse-hamer-hedeby</a>
+                        <a href="https://github.com/LasseHedeby" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github"></i> github.com/LasseHedeby</a>
+                    </div>
+
+                    <div class="hero-actions">
+                        <button type="button" class="btn btn-primary" id="print-cv-btn">
+                            <i class="fa-solid fa-print"></i> Print / Save CV as PDF
+                        </button>
+                        <a href="index.html#agentic-plc" class="btn btn-secondary">
+                            <i class="fa-solid fa-code-branch"></i> View Open-Source Projects
+                        </a>
+                    </div>
+                </div>
+
+                <div class="hero-metrics">
+                    <div class="metric-card">
+                        <span class="metric-number">20+</span>
+                        <span class="metric-label">Years Industrial Experience</span>
+                    </div>
+                    <div class="metric-card">
+                        <span class="metric-number">Global</span>
+                        <span class="metric-label">Multi-Site Standardization Architecture</span>
+                    </div>
+                    <div class="metric-card">
+                        <span class="metric-number">Automation</span>
+                        <span class="metric-label">Siemens SIMATIC/SIMOTION &amp; Beckhoff</span>
+                    </div>
+                    <div class="metric-card">
+                        <span class="metric-number">IEC 62443</span>
+                        <span class="metric-label">OT Security &amp; Machinery Regulation</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Summary / Profile Section -->
+        <section class="section about-section" id="profile">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Profile</span>
+                    <h2 class="section-title">Architecting Scalable, Secure Industrial Systems</h2>
+                </div>
+                <div class="about-grid">
+                    <div class="about-text">
+                        <p>
+                            With over two decades of hands-on experience in industrial automation, advanced machinery development, and enterprise digital transformation, I specialize in engineering systems that unite modern machine automation expectations with digital intelligence.
+                        </p>
+                        <p>
+                            As a key architect behind global manufacturing digitalization, my core expertise lies in multi-site platform engineering, OT cybersecurity implementation (IEC 62443), and standardization using frameworks such as OMAC PackML, Object Oriented Interface (OOI), and Unified Namespace (UNS).
+                        </p>
+                        <p>
+                            Whether designing complex automation and motion control systems with Siemens SIMOTION/SIMATIC or Beckhoff Automation, embedding industrial IoT data streams, enforcing certified machine safety (CMSE®), or building open-source AI agent tooling for TIA Portal and SCL engineering, I deliver human-centric, highly available solutions that protect plant operations while driving long-term operational efficiency.
+                        </p>
+                    </div>
+                    <div class="about-highlights">
+                        <div class="highlight-item">
+                            <i class="fa-solid fa-diagram-project highlight-icon"></i>
+                            <div>
+                                <h4>Plant-Floor to C-Suite Alignment</h4>
+                                <p>Translating business objectives into actionable automation architectures and multi-site standards.</p>
+                            </div>
+                        </div>
+                        <div class="highlight-item">
+                            <i class="fa-solid fa-shield-halved highlight-icon"></i>
+                            <div>
+                                <h4>Human-Centric OT Cybersecurity</h4>
+                                <p>Protecting critical production infrastructure without restricting operational agility or maintenance access.</p>
+                            </div>
+                        </div>
+                        <div class="highlight-item">
+                            <i class="fa-solid fa-boxes-stacked highlight-icon"></i>
+                            <div>
+                                <h4>Modular Standardization</h4>
+                                <p>Creating reusable PLC/HMI libraries and standardized state models to accelerate global line rollouts.</p>
+                            </div>
+                        </div>
+                        <div class="highlight-item">
+                            <i class="fa-solid fa-wand-magic-sparkles highlight-icon"></i>
+                            <div>
+                                <h4>Standards-First Industrial AI</h4>
+                                <p>Bringing deterministic guardrails, clean-code auditing, and human-in-the-loop safety gates to AI-assisted PLC engineering.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Core Competencies Section -->
+        <section class="section competencies-section" id="competencies">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Core Capabilities</span>
+                    <h2 class="section-title">Technical Expertise &amp; Specializations</h2>
+                </div>
+                <div class="competencies-grid">
+
+                    <!-- Card 1 -->
+                    <div class="competency-card">
+                        <div class="card-icon"><i class="fa-solid fa-gears"></i></div>
+                        <h3>Automation &amp; Motion Control</h3>
+                        <p class="card-intro">Deep domain expertise in Siemens SIMATIC (S7-1500, TIA Portal) &amp; SIMOTION platforms, multi-axis motion, and robotics integration — with extensive experience in designing and implementing automated solutions for complex manufacturing processes based on structured text programming.</p>
+                        <ul class="skill-tags">
+                            <li>Siemens SIMATIC/SIMOTION</li>
+                            <li>Beckhoff Automation</li>
+                            <li>Siemens Unified HMI/SCADA</li>
+                            <li>Sick Machine Vision</li>
+                            <li>KUKA, ABB &amp; Universal Robots</li>
+                            <li>Structured Text (ST / SCL)</li>
+                            <li>Object-Oriented Programming (OOP)</li>
+                            <li>Machine Simulation</li>
+                            <li>Digital Twin</li>
+                        </ul>
+                    </div>
+
+                    <!-- Card 2 -->
+                    <div class="competency-card">
+                        <div class="card-icon"><i class="fa-solid fa-network-wired"></i></div>
+                        <h3>Digitalization, IIoT &amp; Industrial AI</h3>
+                        <p class="card-intro">Designing real-time data collection pipelines, edge computing, Unified Namespace (UNS) architectures, and agentic AI workflows for smart manufacturing and PLC software engineering.</p>
+                        <ul class="skill-tags">
+                            <li>Unified Namespace (UNS)</li>
+                            <li>Agentic AI &amp; MCP</li>
+                            <li>MQTT &amp; Node-RED</li>
+                            <li>Grafana &amp; Loki</li>
+                            <li>OEE Optimization</li>
+                            <li>Protocol Buffers (PLC)</li>
+                            <li>Industrial Edge</li>
+                            <li>Industrial AI / Deep Learning</li>
+                            <li>CI / CD</li>
+                            <li>SCRUM</li>
+                            <li>VSCode &amp; Git</li>
+                        </ul>
+                    </div>
+
+                    <!-- Card 3 -->
+                    <div class="competency-card">
+                        <div class="card-icon"><i class="fa-solid fa-lock"></i></div>
+                        <h3>OT Cybersecurity</h3>
+                        <p class="card-intro">Implementing enterprise OT security governance frameworks, network zoning, tamper-evident logging, backup/disaster recovery, and secure remote access protocols.</p>
+                        <ul class="skill-tags">
+                            <li>IEC 62443 Standard</li>
+                            <li>prEN 50742</li>
+                            <li>OT Governance</li>
+                            <li>Tamper-Evident Logging</li>
+                            <li>Backup &amp; Disaster Recovery</li>
+                            <li>Secure Remote Access</li>
+                            <li>Network Segmentation</li>
+                            <li>Zero-Trust OT</li>
+                        </ul>
+                    </div>
+
+                    <!-- Card 4 -->
+                    <div class="competency-card">
+                        <div class="card-icon"><i class="fa-solid fa-sliders"></i></div>
+                        <h3>Industrial Standardization</h3>
+                        <p class="card-intro">Establishing modular software architectures, automated SCL clean-code compliance, and international standardization to maximize software reuse and maintainability.</p>
+                        <ul class="skill-tags">
+                            <li>OMAC PackML</li>
+                            <li>SIMATIC Clean Code</li>
+                            <li>Modularization</li>
+                            <li>PLC &amp; HMI Templates</li>
+                            <li>Multi-Site Scalability</li>
+                            <li>Technical Equipment Standards</li>
+                            <li>Scalable Software Architectures</li>
+                        </ul>
+                    </div>
+
+                    <!-- Card 5 -->
+                    <div class="competency-card">
+                        <div class="card-icon"><i class="fa-solid fa-user-shield"></i></div>
+                        <h3>Machine Safety &amp; Compliance</h3>
+                        <p class="card-intro">End-to-end safety engineering, risk assessments, CE marking compliance, and certified validation of machinery safety systems.</p>
+                        <ul class="skill-tags">
+                            <li>CMSE® Certified (TÜV Nord)</li>
+                            <li>EU Machinery Regulation (MR 2023/1230)</li>
+                            <li>STEP 7 Safety (F-CPU)</li>
+                            <li>CE Marking</li>
+                            <li>Risk Assessments</li>
+                            <li>Safety Validation</li>
+                        </ul>
+                    </div>
+
+                    <!-- Card 6 -->
+                    <div class="competency-card">
+                        <div class="card-icon"><i class="fa-solid fa-list-check"></i></div>
+                        <h3>Technical Lead &amp; Commissioning</h3>
+                        <p class="card-intro">Leading multidisciplinary engineering teams through specification, purchasing, line integration, FAT/SAT, and global commissioning.</p>
+                        <ul class="skill-tags">
+                            <li>Technical Leadership</li>
+                            <li>Project Design</li>
+                            <li>FAT &amp; SAT Execution</li>
+                            <li>Global Commissioning</li>
+                            <li>Vendor &amp; Line Integration</li>
+                            <li>Technical Documentation</li>
+                        </ul>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Deliverables & Key Accomplishments -->
+        <section class="section deliverables-section" id="deliverables">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Key Deliverables</span>
+                    <h2 class="section-title">Enterprise Outcomes &amp; Architecture Work</h2>
+                    <p class="section-description">Selected high-impact engineering deliverables and platform solutions deployed across enterprise manufacturing environments.</p>
+                </div>
+
+                <!-- Filter Buttons -->
+                <div class="filter-bar" role="group" aria-label="Filter deliverables by category">
+                    <button type="button" class="filter-btn active" data-filter="all" aria-pressed="true">All Deliverables</button>
+                    <button type="button" class="filter-btn" data-filter="ot-security" aria-pressed="false">OT Security</button>
+                    <button type="button" class="filter-btn" data-filter="iiot" aria-pressed="false">IIoT &amp; Digitalization</button>
+                    <button type="button" class="filter-btn" data-filter="standardization" aria-pressed="false">Standardization</button>
+                    <button type="button" class="filter-btn" data-filter="automation" aria-pressed="false">Automation &amp; Motion</button>
+                    <button type="button" class="filter-btn" data-filter="simulation" aria-pressed="false">Simulation &amp; Digital Twin</button>
+                </div>
+
+                <div class="deliverables-grid">
+
+                    <!-- Deliverable 1 -->
+                    <div class="deliverable-card" data-category="iiot standardization">
+                        <div>
+                            <div class="deliverable-header">
+                                <span class="category-badge"><i class="fa-solid fa-network-wired"></i> Digitalization</span>
+                                <span class="scope-badge">Enterprise Multi-Site</span>
+                            </div>
+                            <h3>Enterprise IIoT Platform Architecture &amp; Unified Namespace (UNS)</h3>
+                            <p class="deliverable-desc">
+                                Engineered and implemented a scalable, real-time IIoT enterprise platform connecting factory floor PLCs directly to enterprise IT.
+                            </p>
+                            <div class="deliverable-highlights">
+                                <div class="d-highlight"><i class="fa-solid fa-check"></i><span>Standardized IIoT PLC library maintained in GitHub.</span></div>
+                                <div class="d-highlight"><i class="fa-solid fa-check"></i><span>Enabled real-time OEE tracking, predictive insights, and automated data collection.</span></div>
+                                <div class="d-highlight"><i class="fa-solid fa-check"></i><span>Reduced third-party integration overhead.</span></div>
+                                <div class="d-highlight"><i class="fa-solid fa-check"></i><span>Improved maintainability and scalability of the IIoT platform.</span></div>
+                                <div class="d-highlight"><i class="fa-solid fa-check"></i><span>Utilized modern IT-like development practices.</span></div>
+                            </div>
+                        </div>
+                        <div class="deliverable-tech">
+                            <span>MQTT</span><span>Node-RED</span><span>Grafana</span><span>UNS</span><span>CI / CD</span><span>VSCode &amp; Git</span><span>SCRUM</span>
+                        </div>
+                    </div>
+
+                    <!-- Deliverable 2 -->
+                    <div class="deliverable-card" data-category="ot-security">
+                        <div>
+                            <div class="deliverable-header">
+                                <span class="category-badge"><i class="fa-solid fa-shield-halved"></i> OT Security</span>
+                                <span class="scope-badge">Global Governance</span>
+                            </div>
+                            <h3>Global OT Cybersecurity &amp; IEC 62443 Compliance Framework</h3>
+                            <p class="deliverable-desc">
+                                Authored and enforced enterprise-wide OT cybersecurity guidelines aligned with international standards, securing critical machinery against external and internal cyber threats.
+                            </p>
+                            <div class="deliverable-highlights">
+                                <div class="d-highlight"><i class="fa-solid fa-check"></i><span>Implemented multi-site network zoning, secure remote access, and standardized procedures.</span></div>
+                                <div class="d-highlight"><i class="fa-solid fa-check"></i><span>Established disaster recovery, PLC backup, and system restore routines.</span></div>
+                                <div class="d-highlight"><i class="fa-solid fa-check"></i><span>Educated plant staff and third-party integrators on secure OT operating standards.</span></div>
+                            </div>
+                        </div>
+                        <div class="deliverable-tech">
+                            <span>IEC 62443</span><span>Zoning/Segmentation</span><span>Backup/Restore</span><span>Remote Access</span>
+                        </div>
+                    </div>
+
+                    <!-- Deliverable 3 -->
+                    <div class="deliverable-card" data-category="standardization automation">
+                        <div>
+                            <div class="deliverable-header">
+                                <span class="category-badge"><i class="fa-solid fa-sliders"></i> Standardization</span>
+                                <span class="scope-badge">Software Library</span>
+                            </div>
+                            <h3>OMAC PackML Standardized PLC/HMI Software Platform</h3>
+                            <p class="deliverable-desc">
+                                Developed a unified PLC &amp; HMI code library based on OMAC PackML state machines, enabling seamless line integration and modular code reuse across machine builders.
+                            </p>
+                            <div class="deliverable-highlights">
+                                <div class="d-highlight"><i class="fa-solid fa-check"></i><span>Uniform operator interface and state machine behavior across multi-site production facilities.</span></div>
+                                <div class="d-highlight"><i class="fa-solid fa-check"></i><span>Cut software commissioning time on new equipment installations.</span></div>
+                                <div class="d-highlight"><i class="fa-solid fa-check"></i><span>Simplified diagnostic troubleshooting for plant maintenance technicians.</span></div>
+                                <div class="d-highlight"><i class="fa-solid fa-check"></i><span>Enhanced user training and onboarding processes.</span></div>
+                            </div>
+                        </div>
+                        <div class="deliverable-tech">
+                            <span>OMAC PackML</span><span>Siemens SIMATIC &amp; SIMOTION</span><span>Siemens Unified HMI</span><span>Object-Oriented Programming (OOP)</span>
+                        </div>
+                    </div>
+
+                    <!-- Deliverable 4 -->
+                    <div class="deliverable-card" data-category="automation">
+                        <div>
+                            <div class="deliverable-header">
+                                <span class="category-badge"><i class="fa-solid fa-gears"></i> Automation</span>
+                                <span class="scope-badge">High-Speed Machinery</span>
+                            </div>
+                            <h3>High-Precision Motion Control &amp; Robotics Cell Integration</h3>
+                            <p class="deliverable-desc">
+                                Designed and programmed custom multi-axis high-speed automation cells integrating motion controllers, Sick Machine Vision inspection systems, and robotic handling for high-volume production environments.
+                            </p>
+                            <div class="deliverable-highlights">
+                                <div class="d-highlight"><i class="fa-solid fa-check"></i><span>Sub-millimeter position accuracy synchronized with high-throughput production speeds.</span></div>
+                                <div class="d-highlight"><i class="fa-solid fa-check"></i><span>Integrated real-time vision guidance and automated quality check utilizing Deep Learning algorithms.</span></div>
+                                <div class="d-highlight"><i class="fa-solid fa-check"></i><span>Efficient prototype development and deployment processes through modular design principles.</span></div>
+                            </div>
+                        </div>
+                        <div class="deliverable-tech">
+                            <span>Siemens SIMATIC &amp; SIMOTION</span><span>Beckhoff Automation</span><span>Sick Machine Vision</span><span>Robotics</span><span>Structured Text</span><span>AI Assisted Quality Control</span>
+                        </div>
+                    </div>
+
+                    <!-- Deliverable 5 -->
+                    <div class="deliverable-card" data-category="ot-security standardization">
+                        <div>
+                            <div class="deliverable-header">
+                                <span class="category-badge"><i class="fa-solid fa-user-shield"></i> Safety</span>
+                                <span class="scope-badge">CMSE® Certification</span>
+                            </div>
+                            <h3>Machinery Safety Audits, CE Marking &amp; Risk Validation</h3>
+                            <p class="deliverable-desc">
+                                Led comprehensive machine safety assessments, risk mitigations, and safety PLC programming under EU Machinery Regulation guidelines to achieve CE marking compliance for complex production lines.
+                            </p>
+                            <div class="deliverable-highlights">
+                                <div class="d-highlight"><i class="fa-solid fa-check"></i><span>Complete EN ISO 13849-1 / IEC 62061 safety system integration and validations.</span></div>
+                                <div class="d-highlight"><i class="fa-solid fa-check"></i><span>Certified Machinery Safety Expert (CMSE® TÜV Nord) execution and signing.</span></div>
+                                <div class="d-highlight"><i class="fa-solid fa-check"></i><span>Safe human-machine interaction protocols preventing workplace hazards.</span></div>
+                            </div>
+                        </div>
+                        <div class="deliverable-tech">
+                            <span>Machinery Regulation 2023/1230</span><span>ISO 13849-1</span><span>CE Marking</span><span>Risk Assessment</span><span>Functional Safety</span>
+                        </div>
+                    </div>
+
+                    <!-- Deliverable 6 -->
+                    <div class="deliverable-card" data-category="simulation automation">
+                        <div>
+                            <div class="deliverable-header">
+                                <span class="category-badge"><i class="fa-solid fa-cubes"></i> Simulation</span>
+                                <span class="scope-badge">Virtual Twin</span>
+                            </div>
+                            <h3>Machine Simulation &amp; Digital Twin Development</h3>
+                            <p class="deliverable-desc">
+                                Created virtual twin simulations of complex machinery and production lines to validate motion control, digital integrations, and process flows before physical deployment, reducing commissioning time and risk.
+                            </p>
+                            <div class="deliverable-highlights">
+                                <div class="d-highlight"><i class="fa-solid fa-check"></i><span>Machine retrofitting and modernization projects.</span></div>
+                                <div class="d-highlight"><i class="fa-solid fa-check"></i><span>Simultaneous engineering and validation of machine designs.</span></div>
+                                <div class="d-highlight"><i class="fa-solid fa-check"></i><span>Flow simulation and optimization for improved efficiency.</span></div>
+                                <div class="d-highlight"><i class="fa-solid fa-check"></i><span>IIoT &amp; digital integration, validation and deployment.</span></div>
+                            </div>
+                        </div>
+                        <div class="deliverable-tech">
+                            <span>Siemens SIMIT &amp; MCD</span><span>Virtual Components</span><span>Robot Simulation</span><span>Virtual FAT</span><span>AGV/AMR Simulation</span>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Professional Experience Timeline -->
+        <section class="section experience-section" id="experience">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Career History</span>
+                    <h2 class="section-title">Professional Experience</h2>
+                </div>
+
+                <div class="timeline">
+
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <div class="timeline-header">
+                                <div>
+                                    <h3 class="role-title">Software Engineer – Automation</h3>
+                                    <span class="company-name"><i class="fa-solid fa-industry"></i> TRESU, Kolding, Denmark</span>
+                                </div>
+                                <span class="timeline-date"><i class="fa-regular fa-calendar"></i> Jan. 2027 – Present</span>
+                            </div>
+                            <p class="timeline-body">
+                                Developing advanced automation software and standardized software platforms for customized flexographic printing machinery and complex industrial systems delivered to packaging customers worldwide.
+                            </p>
+                            <ul class="timeline-bullets">
+                                <li>PLC &amp; Motion Control Programming (Siemens TIA Portal, SIMATIC &amp; WinCC Unified HMI).</li>
+                                <li>Software &amp; System Architecture Design for complex industrial machinery.</li>
+                                <li>Development &amp; Standardization of TRESU's automation software platforms.</li>
+                                <li>End-to-End Project Participation from engineering design through global commissioning and customer handover.</li>
+                                <li>Technical Sparring across Engineering, Service, Project Management, Product Owners, and external partners.</li>
+                                <li>Troubleshooting &amp; Technical Support for installed machinery worldwide.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <div class="timeline-header">
+                                <div>
+                                    <h3 class="role-title">Advanced Automation Programming Engineer</h3>
+                                    <span class="company-name"><i class="fa-solid fa-building"></i> VELUX Technology Centre, Denmark</span>
+                                </div>
+                                <span class="timeline-date"><i class="fa-regular fa-calendar"></i> Feb. 2016 – Dec. 2026</span>
+                            </div>
+                            <p class="timeline-body">
+                                Led global technical standards for OT cybersecurity, PLC/HMI modular programming, IIoT integration platform architecture, and multi-site governance. Drove digital transformation, bridging corporate IT/OT strategy with plant-floor execution across international manufacturing sites.
+                            </p>
+                            <ul class="timeline-bullets">
+                                <li>Senior Architect for Automation Platforms.</li>
+                                <li>AI Automation Research &amp; Exploration.</li>
+                                <li>Technical Lead on OT Security.</li>
+                                <li>Global Specialist on Machine Safety &amp; Regulations.</li>
+                                <li>Senior Architect within Machine Vision.</li>
+                                <li>Technical Lead &amp; Senior Architect for Digitalization Platforms.</li>
+                                <li>Global Head of Technical Standards in Operations &amp; Supply.</li>
+                                <li>Virtual Commissioning &amp; Digital Twin Implementation.</li>
+                                <li>Technical Leadership &amp; Mentoring.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <div class="timeline-header">
+                                <div>
+                                    <h3 class="role-title">Software Designer Automation</h3>
+                                    <span class="company-name"><i class="fa-solid fa-industry"></i> SVM Automatik A/S, Denmark</span>
+                                </div>
+                                <span class="timeline-date"><i class="fa-regular fa-calendar"></i> Aug. 2015 – Jan. 2016</span>
+                            </div>
+                            <p class="timeline-body">
+                                Hands-on engineering, PLC programming, motion control, and commissioning for complex industrial automation projects and specialized in pharmaceutical packaging equipment.
+                            </p>
+                            <ul class="timeline-bullets">
+                                <li>PLC &amp; HMI Programming.</li>
+                                <li>Motion Control.</li>
+                                <li>Robotics.</li>
+                                <li>GAMP &amp; GMP5.</li>
+                                <li>FAT &amp; SAT.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <div class="timeline-header">
+                                <div>
+                                    <h3 class="role-title">Automation Programmer</h3>
+                                    <span class="company-name"><i class="fa-solid fa-industry"></i> VELUX A/S, Denmark</span>
+                                </div>
+                                <span class="timeline-date"><i class="fa-regular fa-calendar"></i> Jan. 2013 – Jul. 2015</span>
+                            </div>
+                            <p class="timeline-body">
+                                Motion control and advanced PLC programming of automation solutions and machinery for VELUX.
+                            </p>
+                            <ul class="timeline-bullets">
+                                <li>Siemens SIMOTION &amp; SIMATIC Programming.</li>
+                                <li>OMAC PackML Standardization.</li>
+                                <li>MES &amp; Traceability (RFID).</li>
+                                <li>Manufacturing IT.</li>
+                                <li>Technology Development.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <div class="timeline-header">
+                                <div>
+                                    <h3 class="role-title">Automation Engineer</h3>
+                                    <span class="company-name"><i class="fa-solid fa-industry"></i> Eltronic a/s, Denmark</span>
+                                </div>
+                                <span class="timeline-date"><i class="fa-regular fa-calendar"></i> Mar. 2011 – Dec. 2012</span>
+                            </div>
+                            <p class="timeline-body">
+                                Project-based automation engineering, PLC &amp; HMI programming for Danish customers within manufacturing, food &amp; beverage and packaging industries. Hands-on commissioning and site support.
+                            </p>
+                            <ul class="timeline-bullets">
+                                <li>Project Management.</li>
+                                <li>CE-marking, Documentation &amp; Risk Assessment.</li>
+                                <li>Electrical Engineering (CAD).</li>
+                                <li>Functional Safety.</li>
+                                <li>Robot Engineering.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <div class="timeline-header">
+                                <div>
+                                    <h3 class="role-title">Electrical Technician</h3>
+                                    <span class="company-name"><i class="fa-solid fa-industry"></i> Eltronic a/s, Denmark</span>
+                                </div>
+                                <span class="timeline-date"><i class="fa-regular fa-calendar"></i> Oct. 2009 – Feb. 2011</span>
+                            </div>
+                            <p class="timeline-body">
+                                On-site service technician for Danish customers within manufacturing, food &amp; beverage and packaging industries.
+                            </p>
+                            <ul class="timeline-bullets">
+                                <li>PLC, HMI &amp; SCADA operation and maintenance.</li>
+                                <li>Electrical documentation, installation and troubleshooting.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <div class="timeline-header">
+                                <div>
+                                    <h3 class="role-title">On-site Supervisor</h3>
+                                    <span class="company-name"><i class="fa-solid fa-industry"></i> Schur Packaging Systems a/s, Denmark</span>
+                                </div>
+                                <span class="timeline-date"><i class="fa-regular fa-calendar"></i> Aug. 2008 – Oct. 2009</span>
+                            </div>
+                            <p class="timeline-body">
+                                Mechanical and electrical supervision of packaging machinery installation, commissioning, and handover to end-users. Coordinated multi-disciplinary teams and ensured compliance with project timelines and quality standards.
+                            </p>
+                            <ul class="timeline-bullets">
+                                <li>Mechanical and electrical supervision.</li>
+                                <li>PLC &amp; HMI commissioning.</li>
+                                <li>International Projects.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Certifications, Recognition & Community -->
+        <section class="section certifications-section" id="certifications">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">At a Glance</span>
+                    <h2 class="section-title">Certifications, Recognition &amp; Community</h2>
+                </div>
+                <div class="cert-grid">
+
+                    <div class="cert-card">
+                        <div class="cert-icon"><i class="fa-solid fa-award"></i></div>
+                        <div>
+                            <h3>CMSE® – Certified Machinery Safety Expert</h3>
+                            <p class="cert-issuer">TÜV Nord &amp; Pilz</p>
+                            <p class="cert-desc">Certified specialist in functional safety, hazard analysis, safety controller design, and EU Machinery Regulation (2023/1230) compliance.</p>
+                        </div>
+                    </div>
+
+                    <div class="cert-card">
+                        <div class="cert-icon"><i class="fa-solid fa-microchip"></i></div>
+                        <div>
+                            <h3>Siemens SIMATIC &amp; SIMOTION Specialist</h3>
+                            <p class="cert-issuer">Siemens Industrial Automation</p>
+                            <p class="cert-desc">Expert-level proficiency in S7-1500, TIA Portal, SIMOTION motion control, STEP 7 Safety, and Siemens WinCC Unified HMI/SCADA.</p>
+                        </div>
+                    </div>
+
+                    <div class="cert-card">
+                        <div class="cert-icon"><i class="fa-solid fa-eye"></i></div>
+                        <div>
+                            <h3>Industrial Deep Learning Case Study</h3>
+                            <p class="cert-issuer">SICK Sensor Blog &amp; VELUX A/S</p>
+                            <p class="cert-desc">Featured for leading industrial machine-vision development with SICK Deep Learning &amp; AppSpace — cutting vision engineering effort from ~200 to ~20 person-hours while relieving operators of repetitive manual inspection.</p>
+                        </div>
+                    </div>
+
+                    <div class="cert-card">
+                        <div class="cert-icon"><i class="fa-solid fa-house-signal"></i></div>
+                        <div>
+                            <h3>Smart Home &amp; IIoT Community Keynote</h3>
+                            <p class="cert-issuer">Sommerhack / GitHub Community</p>
+                            <p class="cert-desc">Keynote speaker and active open-source contributor in Home Assistant (since 2014), local-first smart home architecture, structured naming conventions, and edge automation protocols.</p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <p>&copy; 2026 Lasse Hamer Hedeby · Curriculum Vitae</p>
+            <div class="footer-links">
+                <a href="index.html"><i class="fa-solid fa-house"></i> Home &amp; Projects</a>
+                <a href="https://github.com/LasseHedeby" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github"></i> GitHub</a>
+                <a href="https://linkedin.com/in/lasse-hamer-hedeby" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-linkedin"></i> LinkedIn</a>
+                <a href="mailto:lasse@hedeby.net"><i class="fa-solid fa-envelope"></i> Email</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Floating Button -->
+    <button type="button" class="back-to-top" id="back-to-top" aria-label="Back to top" title="Back to top">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+    <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "6048a93f43214aa7a583824ce52a9a93"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

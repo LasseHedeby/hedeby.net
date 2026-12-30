@@ -243,6 +243,34 @@ h1, h2, h3, h4 {
     color: var(--accent-cyan-light);
 }
 
+.nav-link-cv {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 5px 13px;
+    border-radius: 999px;
+    border: 1px solid var(--border-color);
+    background-color: var(--bg-card);
+    color: var(--text-primary);
+    font-weight: 600;
+    transition: all var(--transition-fast);
+}
+
+.nav-link-cv i {
+    font-size: 0.78rem;
+    color: var(--accent-cyan-light);
+    transition: transform var(--transition-fast);
+}
+
+.nav-link-cv:hover {
+    border-color: var(--border-accent);
+    color: var(--accent-cyan-light);
+}
+
+.nav-link-cv:hover i {
+    transform: translateX(2px);
+}
+
 .nav-controls {
     display: flex;
     align-items: center;
@@ -402,6 +430,11 @@ h1, h2, h3, h4 {
 
 .btn-full {
     width: 100%;
+}
+
+.btn-sm {
+    padding: 8px 14px;
+    font-size: 0.85rem;
 }
 
 /* Hero Section */
@@ -845,6 +878,418 @@ h1, h2, h3, h4 {
     background-color: var(--accent-cyan-soft);
     color: var(--accent-cyan-light);
     border-color: var(--border-accent);
+}
+
+.oss-pill-test {
+    background-color: var(--accent-green-soft);
+    color: var(--accent-green);
+    border-color: var(--accent-green-border);
+}
+
+.oss-pill-poc {
+    background-color: var(--accent-gold-soft);
+    color: var(--accent-gold);
+    border-color: rgba(245, 158, 11, 0.35);
+}
+
+.oss-featured-card-alt {
+    border-color: var(--accent-green-border);
+}
+
+.oss-featured-card-alt:hover {
+    border-color: var(--accent-green);
+}
+
+/* Personal Hero Status Strip */
+.status-strip {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+    margin-top: 8px;
+}
+
+.status-card {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    background-color: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-md);
+    padding: 20px 22px;
+    color: var(--text-primary);
+    box-shadow: var(--shadow-card);
+    transition: transform var(--transition-fast), border-color var(--transition-fast), background-color var(--transition-smooth);
+}
+
+.status-card:hover {
+    transform: translateY(-4px);
+    border-color: var(--border-accent);
+    color: var(--text-primary);
+}
+
+.status-card-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+}
+
+.status-kicker {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    font-family: var(--font-mono);
+    font-size: 0.74rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--accent-cyan-light);
+}
+
+.status-arrow {
+    color: var(--text-muted);
+    font-size: 0.8rem;
+    transition: transform var(--transition-fast), color var(--transition-fast);
+}
+
+.status-card:hover .status-arrow {
+    color: var(--accent-cyan-light);
+    transform: translateY(2px);
+}
+
+.status-card h3 {
+    font-size: 1.08rem;
+    margin: 2px 0 0;
+}
+
+.status-card p {
+    font-size: 0.88rem;
+    color: var(--text-secondary);
+    line-height: 1.5;
+}
+
+/* Closed-Loop Workflow Strip */
+.workflow-strip {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr) auto minmax(0, 1fr);
+    align-items: stretch;
+    gap: 14px;
+    margin-bottom: 32px;
+}
+
+.workflow-step {
+    background-color: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-md);
+    padding: 18px 20px;
+    display: flex;
+    align-items: flex-start;
+    gap: 14px;
+}
+
+.workflow-index {
+    font-family: var(--font-mono);
+    font-size: 0.8rem;
+    font-weight: 700;
+    color: var(--accent-cyan-light);
+    background-color: var(--accent-cyan-soft);
+    border: 1px solid var(--border-accent);
+    border-radius: var(--radius-sm);
+    padding: 4px 8px;
+    flex-shrink: 0;
+}
+
+.workflow-step h4 {
+    font-size: 0.98rem;
+    margin-bottom: 4px;
+}
+
+.workflow-step p {
+    font-size: 0.84rem;
+    color: var(--text-secondary);
+    line-height: 1.48;
+}
+
+.workflow-arrow {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--accent-cyan-light);
+    font-size: 0.95rem;
+}
+
+/* Siemens SIMATIC PLC Libraries Section */
+.libraries-section {
+    background: radial-gradient(circle at 12% 20%, var(--hero-glow-2) 0%, transparent 45%);
+}
+
+.library-standards-bar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px 18px;
+    background-color: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-md);
+    padding: 14px 20px;
+    margin-bottom: 28px;
+}
+
+.std-item {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 0.84rem;
+    font-weight: 500;
+    color: var(--text-secondary);
+}
+
+.std-item i {
+    color: var(--accent-cyan-light);
+    font-size: 0.88rem;
+}
+
+.libraries-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1.45fr) minmax(0, 0.85fr);
+    gap: 24px;
+    align-items: stretch;
+}
+
+.library-card {
+    background: var(--featured-bg);
+    border: 1px solid var(--border-accent);
+    border-radius: var(--radius-lg);
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    box-shadow: var(--shadow-card);
+    min-width: 0;
+    transition: all var(--transition-smooth);
+}
+
+.library-card:hover {
+    transform: translateY(-4px);
+}
+
+.library-card h3 {
+    font-family: var(--font-mono);
+    font-size: 1.4rem;
+    margin-bottom: 12px;
+}
+
+.library-card h3 a {
+    color: var(--text-primary);
+}
+
+.library-card h3 a:hover {
+    color: var(--accent-cyan-light);
+}
+
+.badge-group {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+}
+
+.library-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 18px;
+}
+
+.library-upcoming-card {
+    background-color: var(--bg-surface-alt);
+    border: 1px dashed var(--border-color);
+    border-radius: var(--radius-lg);
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 12px;
+    min-width: 0;
+    transition: border-color var(--transition-fast);
+}
+
+.library-upcoming-card:hover {
+    border-color: var(--border-accent);
+}
+
+.upcoming-icon {
+    width: 48px;
+    height: 48px;
+    border-radius: var(--radius-sm);
+    background-color: var(--accent-cyan-soft);
+    color: var(--accent-cyan-light);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.35rem;
+}
+
+.upcoming-prefix {
+    font-family: var(--font-mono);
+    font-size: 0.78rem;
+    font-weight: 700;
+    color: var(--accent-cyan-light);
+    letter-spacing: 0.04em;
+}
+
+.library-upcoming-card h3 {
+    font-size: 1.2rem;
+}
+
+.library-upcoming-card p {
+    font-size: 0.9rem;
+    color: var(--text-secondary);
+    line-height: 1.6;
+}
+
+.upcoming-footer .oss-card-link {
+    margin-top: 6px;
+}
+
+.oss-grid-two {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+/* Personal About & CV Pointer Section */
+.about-personal-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1.35fr) minmax(0, 0.85fr);
+    gap: 36px;
+    align-items: center;
+}
+
+.about-personal-bio .section-title {
+    margin-bottom: 18px;
+}
+
+.about-personal-bio p {
+    color: var(--text-secondary);
+    font-size: 1.02rem;
+    margin-bottom: 16px;
+}
+
+.connect-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 24px;
+}
+
+.connect-chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background-color: var(--bg-card);
+    border: 1px solid var(--border-color);
+    color: var(--text-primary);
+    padding: 9px 15px;
+    border-radius: 999px;
+    font-size: 0.88rem;
+    font-weight: 600;
+    transition: all var(--transition-fast);
+}
+
+.connect-chip i {
+    color: var(--accent-cyan-light);
+}
+
+.connect-chip:hover {
+    border-color: var(--border-accent);
+    color: var(--accent-cyan-light);
+    transform: translateY(-2px);
+}
+
+.cv-callout-card {
+    background: var(--featured-bg);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-lg);
+    padding: 30px;
+    box-shadow: var(--shadow-card);
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.cv-callout-icon {
+    width: 48px;
+    height: 48px;
+    border-radius: var(--radius-sm);
+    background-color: var(--accent-cyan-soft);
+    color: var(--accent-cyan-light);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.35rem;
+    margin-bottom: 4px;
+}
+
+.cv-callout-card .section-tag {
+    margin-bottom: 0;
+}
+
+.cv-callout-card h3 {
+    font-size: 1.35rem;
+}
+
+.cv-callout-card p {
+    font-size: 0.92rem;
+    color: var(--text-secondary);
+    margin-bottom: 10px;
+}
+
+/* Dedicated CV Page Additions */
+.cv-breadcrumb {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    font-family: var(--font-mono);
+    font-size: 0.82rem;
+    color: var(--text-muted);
+    margin-bottom: 16px;
+}
+
+.cv-breadcrumb a {
+    color: var(--accent-cyan-light);
+    font-weight: 600;
+}
+
+.cv-breadcrumb a:hover {
+    color: var(--text-primary);
+}
+
+.cv-meta-bar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px 22px;
+    margin-bottom: 28px;
+    padding: 14px 18px;
+    background-color: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-md);
+    font-size: 0.9rem;
+    color: var(--text-secondary);
+}
+
+.cv-meta-bar span,
+.cv-meta-bar a {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: var(--text-primary);
+    font-weight: 500;
+}
+
+.cv-meta-bar i {
+    color: var(--accent-cyan-light);
+}
+
+.cv-meta-bar a:hover {
+    color: var(--accent-cyan-light);
 }
 
 .oss-featured-title {
@@ -1320,15 +1765,28 @@ h1, h2, h3, h4 {
         gap: 16px;
     }
 
-    .oss-featured-card {
+    .oss-featured-card,
+    .libraries-grid,
+    .about-personal-grid {
         grid-template-columns: 1fr;
+    }
+
+    .workflow-strip {
+        grid-template-columns: 1fr;
+    }
+
+    .workflow-arrow {
+        transform: rotate(90deg);
+        padding: 2px 0;
     }
 }
 
 @media (max-width: 992px) {
     .about-grid,
     .contact-card,
-    .cert-grid {
+    .cert-grid,
+    .status-strip,
+    .oss-grid-two {
         grid-template-columns: 1fr;
     }
 
@@ -1428,9 +1886,11 @@ h1, h2, h3, h4 {
     }
 
     .navbar,
+    .cv-breadcrumb,
     .filter-bar,
     .hero-actions,
     .oss-actions,
+    .library-links,
     .section-cta,
     .contact-actions,
     .contact-visual,

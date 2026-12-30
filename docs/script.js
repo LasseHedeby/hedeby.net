@@ -109,7 +109,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const navbar = document.getElementById('navbar');
     const backToTop = document.getElementById('back-to-top');
     const sections = document.querySelectorAll('section[id]');
-    const navLinks = document.querySelectorAll('.nav-link');
+    const navLinks = document.querySelectorAll('.nav-link[href^="#"]');
 
     const handleScroll = () => {
         const scrollY = window.scrollY;
@@ -175,7 +175,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     if (!prefersReducedMotion && 'IntersectionObserver' in window) {
         const revealTargets = document.querySelectorAll(
-            '.competency-card, .deliverable-card, .oss-featured-card, .oss-card, .timeline-item, .cert-card'
+            '.status-card, .workflow-step, .competency-card, .deliverable-card, .oss-featured-card, .oss-card, .library-card, .library-upcoming-card, .cv-callout-card, .timeline-item, .cert-card'
         );
 
         const revealVisible = () => {

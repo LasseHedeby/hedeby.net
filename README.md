@@ -5,18 +5,18 @@
 [![Hosted on GitHub Pages](https://img.shields.io/badge/Hosted%20on-GitHub%20Pages-181717?logo=github&logoColor=white)](https://pages.github.com/)
 [![Stack](https://img.shields.io/badge/Stack-HTML%20%7C%20CSS%20%7C%20Vanilla%20JS-38bdf8)](#tech-stack)
 
-Source repository for [**hedeby.net**](https://hedeby.net) — the personal portfolio, CV, and open-source showcase of **Lasse Hamer Hedeby**, Senior Automation Engineer & Enterprise OT Architect.
+Source repository for [**hedeby.net**](https://hedeby.net) — the personal website, open-source project hub, and dedicated CV of **Lasse Hamer Hedeby**.
 
 ---
 
 ## Highlights
 
-- **Zero-Build Static Architecture:** Pure HTML5, CSS3 custom properties, and vanilla JavaScript — fast, dependency-free, and deployed directly from `/docs` via GitHub Pages.
-- **Light & Dark Mode Selector:** Persistent theme toggle (`localStorage`) with automatic `prefers-color-scheme` detection and flash-free initial rendering.
-- **AI & Industrial Automation Open-Source Showcase:** Features public GitHub engineering projects including [`siemens-simatic-agentic-skills`](https://github.com/LasseHedeby/siemens-simatic-agentic-skills), [`simatic-protobuf`](https://github.com/LasseHedeby/simatic-protobuf), [`machinery-logging-platform`](https://github.com/LasseHedeby/machinery-logging-platform), and [`ha-christmas-story-2024`](https://github.com/LasseHedeby/ha-christmas-story-2024).
-- **Interactive Deliverables Filtering:** Filter enterprise OT architecture, IIoT/UNS, IEC 62443 security, standardization, motion control, and digital twin deliverables by domain.
-- **Print / Save as PDF CV:** Built-in `@media print` stylesheet and one-click print action for generating a clean, light-mode PDF CV.
-- **SEO & Accessibility:** Open Graph / Twitter Card metadata, `Person` JSON-LD structured data, skip-to-content navigation, keyboard-accessible controls, and `prefers-reduced-motion` support.
+- **Personal & Project-First Structure:** Focused on Lasse's open-source work rather than a corporate advisory pitch, with the full Personal CV moved onto its own dedicated page (`docs/cv.html`).
+- **Agentic AI PLC Development Section:** Dedicated showcase of the Siemens SIMATIC closed-loop AI + testing stack — [`siemens-simatic-agentic-skills`](https://github.com/LasseHedeby/siemens-simatic-agentic-skills) (`v0.3`) and [`TiaUnitTest`](https://github.com/LasseHedeby/TiaUnitTest) (`tiaut`, PoC `v0.1.x`).
+- **Siemens SIMATIC PLC Libraries Catalog:** Dedicated extensible section for pure-SCL S7-1500 libraries, starting with [`simatic-protobuf`](https://github.com/LasseHedeby/simatic-protobuf) (`LProto`) and its online docs, PDF manual, and native TIA Portal `Shift+F1` help bundle.
+- **Other Open-Source Projects:** Highlights [`machinery-logging-platform`](https://github.com/LasseHedeby/machinery-logging-platform) (EU 2023/1230 & prEN 50742 PoC) and [`ha-christmas-story-2024`](https://github.com/LasseHedeby/ha-christmas-story-2024).
+- **Persistent Light & Dark Mode Selector:** Shared across both `index.html` and `cv.html` via `localStorage` with `prefers-color-scheme` detection and flash-free initial rendering.
+- **Dedicated Print-Ready Personal CV (`docs/cv.html`):** Career timeline, competencies, interactive deliverables filter, certifications, and one-click `@media print` PDF export.
 
 ---
 
@@ -25,11 +25,12 @@ Source repository for [**hedeby.net**](https://hedeby.net) — the personal port
 ```text
 hedeby.net/
 ├── docs/                   # GitHub Pages publishing root (hedeby.net)
-│   ├── index.html          # Main portfolio & CV page
+│   ├── index.html          # Personal homepage & open-source project hub
+│   ├── cv.html             # Dedicated Personal CV page (print-ready PDF)
 │   ├── styles.css          # Dark/Light theme tokens, responsive layout, print CSS
 │   ├── script.js           # Theme switcher, nav/scroll state, filtering, print trigger
 │   ├── CNAME               # Custom domain configuration (hedeby.net)
-│   └── assets/             # Deployed favicon and contact world map image
+│   └── assets/             # Deployed favicon and archived graphic assets
 ├── Assets/                 # Source/archive graphic assets (not served by Pages)
 ├── LICENSE                 # MIT License (website source code)
 ├── .gitignore              # Local OS/editor ignores
@@ -55,7 +56,7 @@ No build tools or package managers required. Serve the `docs/` directory with an
 python3 -m http.server 8000 --directory docs
 ```
 
-Then open [http://localhost:8000](http://localhost:8000) in your browser.
+Then open [http://localhost:8000](http://localhost:8000) (and [http://localhost:8000/cv.html](http://localhost:8000/cv.html)) in your browser.
 
 ---
 
@@ -67,6 +68,6 @@ GitHub Pages publishes directly from the **`docs/`** folder on the **`main`** br
 
 ## License & Content Notice
 
-- **Website Source Code (`docs/index.html`, `docs/styles.css`, `docs/script.js`):** Licensed under the [MIT License](./LICENSE).
+- **Website Source Code (`docs/index.html`, `docs/cv.html`, `docs/styles.css`, `docs/script.js`):** Licensed under the [MIT License](./LICENSE).
 - **Personal Content & Identity:** Biographical copy, career history, contact details, and branding belong to **Lasse Hamer Hedeby** (All Rights Reserved) and may not be reused to impersonate or represent the author.
 - **Third-Party Assets (`Assets/`):** Stock and template files archived under `Assets/` remain subject to their respective original licenses (see individual license files inside `Assets/`).
