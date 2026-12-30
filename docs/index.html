@@ -13,11 +13,13 @@
     <meta property="og:url" content="https://hedeby.net/">
     <meta property="og:title" content="Lasse Hamer Hedeby | Automation Engineer &amp; Open-Source Projects">
     <meta property="og:description" content="Personal website of Lasse Hamer Hedeby — building Agentic AI workflows for Siemens SIMATIC PLCs, open-source TIA Portal unit testing, and deterministic SCL libraries.">
+    <meta property="og:image" content="https://hedeby.net/assets/portrait.png">
 
     <!-- Twitter / X Card -->
     <meta name="twitter:card" content="summary">
     <meta name="twitter:title" content="Lasse Hamer Hedeby | Automation Engineer &amp; Open-Source Projects">
     <meta name="twitter:description" content="Agentic AI PLC development, Siemens SIMATIC SCL libraries, TiaUnitTest, and open-source industrial automation projects by Lasse Hamer Hedeby.">
+    <meta name="twitter:image" content="https://hedeby.net/assets/portrait.png">
 
     <title>Lasse Hamer Hedeby | Automation Engineer &amp; Open-Source Projects</title>
 
@@ -42,6 +44,7 @@
             "@type": "Person",
             "name": "Lasse Hamer Hedeby",
             "url": "https://hedeby.net/",
+            "image": "https://hedeby.net/assets/portrait.png",
             "email": "mailto:lasse@hedeby.net",
             "jobTitle": "Senior Automation Engineer & Enterprise OT Architect",
             "address": {
@@ -67,7 +70,7 @@
 
     <!-- Favicon -->
     <link rel="icon" type="image/x-icon" href="assets/favicon.ico" />
-    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="styles.css?v=5">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
@@ -124,27 +127,48 @@
     <main id="main-content">
         <!-- Personal Hero Section -->
         <section class="hero hero-personal" id="top">
+            <div class="hero-grid-bg" aria-hidden="true"></div>
             <div class="container hero-container">
-                <div class="hero-content">
-                    <div class="hero-badge">
-                        <span class="badge-dot"></span> Automation Engineer · Open-Source Builder · Denmark
+                <div class="hero-intro-grid">
+                    <div class="hero-content">
+                        <div class="hero-badge">
+                            <span class="badge-dot"></span> Automation Engineer · Open-Source Builder · Denmark
+                        </div>
+                        <h1 class="hero-title">
+                            Hi, I'm Lasse Hedeby.
+                        </h1>
+                        <h2 class="hero-subtitle">
+                            Building open-source tools, deterministic SIMATIC PLC libraries, and agentic AI workflows for industrial automation.
+                        </h2>
+                        <p class="hero-description">
+                            This is my personal corner of the web where I share the projects I build and explore. After 20+ years working with Siemens SIMATIC/SIMOTION, OT security, and multi-site manufacturing platforms, I spend my spare time pushing modern software engineering into the PLC world — from standards-compliant AI agent tooling and headless PLCSIM Advanced unit testing to pure-SCL libraries and Home Assistant experiments.
+                        </p>
+                        <div class="hero-actions">
+                            <a href="#agentic-plc" class="btn btn-primary"><i class="fa-solid fa-robot"></i> Agentic AI PLC Dev</a>
+                            <a href="#plc-libraries" class="btn btn-secondary"><i class="fa-solid fa-cubes"></i> SIMATIC Libraries</a>
+                            <a href="cv.html" class="btn btn-secondary"><i class="fa-regular fa-file-lines"></i> Personal CV</a>
+                            <a href="https://github.com/LasseHedeby" target="_blank" rel="noopener noreferrer" class="btn btn-icon" title="GitHub Profile" aria-label="GitHub Profile"><i class="fa-brands fa-github"></i></a>
+                            <a href="https://linkedin.com/in/lasse-hamer-hedeby" target="_blank" rel="noopener noreferrer" class="btn btn-icon" title="LinkedIn Profile" aria-label="LinkedIn Profile"><i class="fa-brands fa-linkedin"></i></a>
+                            <a href="mailto:lasse@hedeby.net" class="btn btn-icon" title="Send Email" aria-label="Send Email"><i class="fa-solid fa-envelope"></i></a>
+                        </div>
                     </div>
-                    <h1 class="hero-title">
-                        Hi, I'm Lasse Hedeby.
-                    </h1>
-                    <h2 class="hero-subtitle">
-                        Building open-source tools, deterministic SIMATIC PLC libraries, and agentic AI workflows for industrial automation.
-                    </h2>
-                    <p class="hero-description">
-                        This is my personal corner of the web where I share the projects I build and explore. After 20+ years working with Siemens SIMATIC/SIMOTION, OT security, and multi-site manufacturing platforms, I spend my spare time pushing modern software engineering into the PLC world — from standards-compliant AI agent tooling and headless PLCSIM Advanced unit testing to pure-SCL libraries and Home Assistant experiments.
-                    </p>
-                    <div class="hero-actions">
-                        <a href="#agentic-plc" class="btn btn-primary"><i class="fa-solid fa-robot"></i> Agentic AI PLC Dev</a>
-                        <a href="#plc-libraries" class="btn btn-secondary"><i class="fa-solid fa-cubes"></i> SIMATIC Libraries</a>
-                        <a href="cv.html" class="btn btn-secondary"><i class="fa-regular fa-file-lines"></i> Personal CV</a>
-                        <a href="https://github.com/LasseHedeby" target="_blank" rel="noopener noreferrer" class="btn btn-icon" title="GitHub Profile" aria-label="GitHub Profile"><i class="fa-brands fa-github"></i></a>
-                        <a href="https://linkedin.com/in/lasse-hamer-hedeby" target="_blank" rel="noopener noreferrer" class="btn btn-icon" title="LinkedIn Profile" aria-label="LinkedIn Profile"><i class="fa-brands fa-linkedin"></i></a>
-                        <a href="mailto:lasse@hedeby.net" class="btn btn-icon" title="Send Email" aria-label="Send Email"><i class="fa-solid fa-envelope"></i></a>
+
+                    <!-- Portrait Visual Medallion -->
+                    <div class="hero-portrait-wrap">
+                        <div class="portrait-medallion">
+                            <svg class="portrait-orbit" viewBox="0 0 320 320" aria-hidden="true">
+                                <circle cx="160" cy="160" r="152" fill="none" stroke="currentColor" stroke-width="1.2" stroke-dasharray="6 8" opacity="0.45" />
+                                <circle cx="160" cy="160" r="136" fill="none" stroke="currentColor" stroke-width="1" opacity="0.22" />
+                                <circle cx="160" cy="8" r="4" fill="var(--accent-cyan-light)" />
+                                <circle cx="292" cy="236" r="3.5" fill="var(--accent-green)" />
+                                <circle cx="28" cy="236" r="3" fill="var(--accent-cyan-light)" opacity="0.7" />
+                            </svg>
+                            <div class="portrait-frame">
+                                <img src="assets/portrait.png" alt="Illustrated portrait of Lasse Hamer Hedeby" class="portrait-img" width="248" height="248">
+                            </div>
+                            <span class="portrait-chip portrait-chip-top"><i class="fa-solid fa-microchip"></i> SIMATIC &amp; SCL</span>
+                            <span class="portrait-chip portrait-chip-bottom"><i class="fa-solid fa-robot"></i> Agentic AI</span>
+                        </div>
                     </div>
                 </div>
 
@@ -164,7 +188,7 @@
                             <span class="status-arrow"><i class="fa-solid fa-arrow-down"></i></span>
                         </div>
                         <h3>Deterministic SIMATIC Libraries</h3>
-                        <p>Pure-SCL S7-1500 libraries following Siemens Style Guide V2.1.0 &amp; Clean Code — starting with <code>simatic-protobuf</code> (<code>LProto</code>).</p>
+                        <p>Pure-SCL S7-1500 libraries built to Siemens Style Guide &amp; Clean Code standards — starting with <code>simatic-protobuf</code> (<code>LProto</code>).</p>
                     </a>
                     <a href="#projects" class="status-card">
                         <div class="status-card-top">
@@ -197,23 +221,32 @@
                 <!-- Closed-Loop Workflow Strip -->
                 <div class="workflow-strip" aria-label="Agentic AI PLC development workflow">
                     <div class="workflow-step">
-                        <span class="workflow-index">01</span>
+                        <div class="workflow-icon-col">
+                            <span class="workflow-index">01</span>
+                            <i class="fa-solid fa-wand-magic-sparkles workflow-icon" aria-hidden="true"></i>
+                        </div>
                         <div>
                             <h4>Author with Guardrails</h4>
-                            <p>AI writes SCL &amp; Unified JS constrained by Siemens Style Guide V2.1.0, Clean Code (<code>CC001</code>–<code>CC032</code>), and Tier-1 Safety rules.</p>
+                            <p>AI writes SCL &amp; Unified JS constrained by official Siemens Style Guides, SIMATIC Clean Code, and functional safety rules.</p>
                         </div>
                     </div>
                     <div class="workflow-arrow" aria-hidden="true"><i class="fa-solid fa-arrow-right"></i></div>
                     <div class="workflow-step">
-                        <span class="workflow-index">02</span>
+                        <div class="workflow-icon-col">
+                            <span class="workflow-index">02</span>
+                            <i class="fa-solid fa-magnifying-glass-chart workflow-icon" aria-hidden="true"></i>
+                        </div>
                         <div>
                             <h4>Audit &amp; Sync Live TIA</h4>
-                            <p>Run static pre-FAT/SAT compliance audits via Python CLI and interact with live TIA Portal projects through MCP.</p>
+                            <p>Run automated pre-FAT/SAT compliance audits via Python CLI and interact with live TIA Portal projects through MCP.</p>
                         </div>
                     </div>
                     <div class="workflow-arrow" aria-hidden="true"><i class="fa-solid fa-arrow-right"></i></div>
                     <div class="workflow-step">
-                        <span class="workflow-index">03</span>
+                        <div class="workflow-icon-col">
+                            <span class="workflow-index">03</span>
+                            <i class="fa-solid fa-vial-circle-check workflow-icon" aria-hidden="true"></i>
+                        </div>
                         <div>
                             <h4>Verify in PLCSIM Advanced</h4>
                             <p>Generate isolated SCL test harnesses and run deterministic cycle- &amp; time-stepped unit tests over gRPC from Linux or Windows.</p>
@@ -224,59 +257,159 @@
                 <!-- Repo 1: siemens-simatic-agentic-skills -->
                 <article class="oss-featured-card">
                     <div class="oss-featured-main">
-                        <div class="oss-meta-row">
-                            <span class="oss-pill oss-pill-ai"><i class="fa-solid fa-robot"></i> AI Rules, Skills &amp; MCP</span>
-                            <span class="oss-pill">v0.3</span>
-                            <span class="oss-pill">MIT License</span>
-                            <span class="oss-pill">S7-1200 / S7-1500</span>
+                        <div class="project-brand-row">
+                            <div class="project-logo-badge project-logo-svg" aria-hidden="true">
+                                <svg viewBox="0 0 64 64" width="52" height="52">
+                                    <rect width="64" height="64" rx="14" fill="#0d1829"/>
+                                    <rect x="3" y="3" width="58" height="58" rx="11.5" fill="none" stroke="#0284c7" stroke-opacity="0.45" stroke-width="1.5"/>
+                                    <path d="M32 13L50 22L32 31L14 22L32 13Z" fill="#38bdf8" fill-opacity="0.24" stroke="#38bdf8" stroke-width="2" stroke-linejoin="round"/>
+                                    <path d="M14 31L32 40L50 31" fill="none" stroke="#0ea5e9" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+                                    <path d="M14 40L32 49L50 40" fill="none" stroke="#10b981" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+                                    <circle cx="50" cy="15" r="3" fill="#10b981"/>
+                                </svg>
+                            </div>
+                            <div class="project-brand-meta">
+                                <div class="oss-meta-row">
+                                    <span class="oss-pill oss-pill-ai"><i class="fa-solid fa-robot"></i> AI Rules, Skills &amp; MCP</span>
+                                    <span class="oss-pill">MIT License</span>
+                                    <span class="oss-pill">S7-1200 / S7-1500</span>
+                                </div>
+                                <h3 class="oss-featured-title">
+                                    <a href="https://github.com/LasseHedeby/siemens-simatic-agentic-skills" target="_blank" rel="noopener noreferrer">
+                                        siemens-simatic-agentic-skills
+                                    </a>
+                                </h3>
+                            </div>
                         </div>
-                        <h3 class="oss-featured-title">
-                            <a href="https://github.com/LasseHedeby/siemens-simatic-agentic-skills" target="_blank" rel="noopener noreferrer">
-                                siemens-simatic-agentic-skills
-                            </a>
-                        </h3>
                         <p class="oss-featured-desc">
-                            A layered AI agent workspace and reusable <strong>Antigravity</strong> plugin &amp; skill set for <strong>Siemens SIMATIC S7-1200/1500</strong> PLC software engineering, <strong>STEP 7 Safety</strong>, <strong>WinCC Unified HMI</strong>, and <strong>IEC 61131-3 / SCL Clean Code</strong> (<code>CC001</code>–<code>CC032</code>). Built with a strict four-tier standards precedence and mandatory human approval gates on all fail-safe changes.
+                            A layered AI agent workspace and reusable <strong>Antigravity</strong> plugin &amp; skill set for <strong>Siemens SIMATIC S7-1200/1500</strong> PLC software engineering, <strong>STEP 7 Safety</strong>, <strong>WinCC Unified HMI</strong>, and <strong>IEC 61131-3 / SCL Clean Code</strong>. Built with a strict tiered standards hierarchy and mandatory human approval gates on all fail-safe changes.
                         </p>
                         <div class="deliverable-highlights">
-                            <div class="d-highlight"><i class="fa-solid fa-check"></i><span><strong>4 On-Demand Engineering Skills:</strong> <code>simatic-scl-author</code>, <code>simatic-safety-review</code>, <code>wincc-unified-hmi</code>, and <code>simatic-code-audit</code> backed by verified SCL &amp; JS templates.</span></div>
-                            <div class="d-highlight"><i class="fa-solid fa-check"></i><span><strong>Live TIA Portal MCP Companion (<code>simatic-tia-mcp</code>):</strong> Connects AI agents directly to Siemens TIA Portal via Model Context Protocol (Windows stdio or Streamable HTTP bridge for Linux).</span></div>
-                            <div class="d-highlight"><i class="fa-solid fa-check"></i><span><strong>Pre-FAT / Pre-SAT Compliance CLI:</strong> Zero-dependency Python 3.10+ auditor validating <code>.scl</code>, <code>.s7dcl</code>, <code>.udt</code>, <code>.db</code>, and Unified <code>.js</code> exports with CI-ready output.</span></div>
-                            <div class="d-highlight"><i class="fa-solid fa-check"></i><span><strong>Safety-First Governance:</strong> Tier 1 functional safety (IEC 61508 / ISO 13849 / Safety Guideline V1.6) always wins, enforcing explicit human sign-off on any F-CPU logic.</span></div>
+                            <div class="d-highlight"><i class="fa-solid fa-check"></i><span><strong>Modular Engineering Skills:</strong> Dedicated on-demand skills for SCL authoring, fail-safe safety review, WinCC Unified HMI scripting, and compliance auditing with verified templates.</span></div>
+                            <div class="d-highlight"><i class="fa-solid fa-check"></i><span><strong>Live TIA Portal MCP Companion (<code>simatic-tia-mcp</code>):</strong> Connects AI agents directly to Siemens TIA Portal via Model Context Protocol (Windows stdio or HTTP bridge for Linux).</span></div>
+                            <div class="d-highlight"><i class="fa-solid fa-check"></i><span><strong>Pre-FAT / Pre-SAT Compliance CLI:</strong> Zero-dependency Python auditor validating exported PLC blocks, UDTs, DBs, and Unified JS with CI-ready output.</span></div>
+                            <div class="d-highlight"><i class="fa-solid fa-check"></i><span><strong>Safety-First Governance:</strong> Functional safety standards (IEC 61508 / ISO 13849 / SIMATIC Safety Guidelines) always take precedence, enforcing explicit human sign-off on any F-CPU logic.</span></div>
                         </div>
                         <div class="oss-actions">
                             <a href="https://github.com/LasseHedeby/siemens-simatic-agentic-skills" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
                                 <i class="fa-brands fa-github"></i> Explore Repository
                             </a>
-                            <a href="https://github.com/LasseHedeby/siemens-simatic-agentic-skills/releases/tag/v0.3" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
-                                <i class="fa-solid fa-tag"></i> v0.3 Release
+                            <a href="https://github.com/LasseHedeby/siemens-simatic-agentic-skills/releases/latest" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+                                <i class="fa-solid fa-tag"></i> Latest Release
                             </a>
                         </div>
                     </div>
 
-                    <div class="oss-architecture-panel" aria-label="Siemens SIMATIC Agentic Skills architecture">
+                    <div class="oss-architecture-panel" aria-label="Siemens SIMATIC Agentic Skills 3-layer architecture diagram">
                         <div class="arch-panel-header">
                             <i class="fa-solid fa-layer-group"></i>
                             <span>3-Layer Progressive Disclosure</span>
                         </div>
-                        <div class="arch-stack">
-                            <div class="arch-layer">
-                                <span class="arch-step">Layer 1</span>
-                                <strong>Always-On Rules (<code>AGENTS.md</code>)</strong>
-                                <p>4-tier authority hierarchy, naming rules, &amp; mandatory human safety gates.</p>
-                            </div>
-                            <div class="arch-connector" aria-hidden="true"><i class="fa-solid fa-arrow-down"></i></div>
-                            <div class="arch-layer">
-                                <span class="arch-step">Layer 2</span>
-                                <strong>4 Specialized Skills + TIA MCP</strong>
-                                <p>SCL Author · Safety Review · WinCC Unified · Code Audit · Live TIA Portal MCP.</p>
-                            </div>
-                            <div class="arch-connector" aria-hidden="true"><i class="fa-solid fa-arrow-down"></i></div>
-                            <div class="arch-layer">
-                                <span class="arch-step">Layer 3</span>
-                                <strong>Distilled Siemens Knowledge Base</strong>
-                                <p>Safety V1.6 (<code>109750255</code>) · Style Guide V2.1.0 &amp; HMI V1.0 (<code>81318674</code>) · Clean Code <code>CC001–CC032</code>.</p>
-                            </div>
+                        <div class="arch-diagram-wrap">
+                            <svg viewBox="0 0 420 424" class="arch-diagram-svg" role="img" aria-label="3-layer progressive disclosure diagram: Engineering Task flows into Layer 1 Always-On Rules AGENTS.md with human safety gate and priority hierarchy, Layer 2 on-demand skills plus live TIA Portal MCP, and Layer 3 distilled Siemens knowledge base">
+                                <defs>
+                                    <pattern id="arch-dots-1" width="16" height="16" patternUnits="userSpaceOnUse">
+                                        <circle cx="2" cy="2" r="0.9" fill="var(--border-color)" />
+                                    </pattern>
+                                </defs>
+                                <rect width="420" height="424" rx="10" fill="var(--bg-dark)" />
+                                <rect width="420" height="424" rx="10" fill="url(#arch-dots-1)" opacity="0.65" />
+
+                                <!-- Top Trigger Pill -->
+                                <rect x="108" y="12" width="204" height="30" rx="15" fill="var(--accent-cyan-soft)" stroke="var(--border-accent)" stroke-width="1.4"/>
+                                <circle cx="128" cy="27" r="4" fill="var(--accent-cyan-light)"/>
+                                <text x="218" y="31.5" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="12" font-weight="700" fill="var(--accent-cyan-light)">Engineering Task</text>
+
+                                <!-- Arrow down to Layer 1 -->
+                                <line x1="210" y1="42" x2="210" y2="59" stroke="var(--accent-cyan-light)" stroke-width="2"/>
+                                <polygon points="205,56 215,56 210,64" fill="var(--accent-cyan-light)"/>
+
+                                <!-- LAYER 1: Always-On Rules -->
+                                <rect x="14" y="66" width="392" height="96" rx="10" fill="var(--bg-card)" stroke="var(--border-accent)" stroke-width="1.5"/>
+                                <rect x="14" y="66" width="6" height="96" rx="3" fill="var(--accent-cyan-light)"/>
+                                <text x="30" y="88" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700" fill="var(--accent-green)">LAYER 1 · ALWAYS-ON</text>
+                                <rect x="278" y="74" width="116" height="22" rx="11" fill="var(--accent-gold-soft)" stroke="var(--accent-gold)" stroke-opacity="0.55" stroke-width="1"/>
+                                <text x="336" y="89" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="700" fill="var(--accent-gold)">SAFETY GATE</text>
+
+                                <text x="30" y="112" font-family="Inter, sans-serif" font-size="14" font-weight="700" fill="var(--text-primary)">AGENTS.md — Priority Rules</text>
+
+                                <!-- Priority Ladder -->
+                                <g font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="700" text-anchor="middle">
+                                    <rect x="30" y="124" width="80" height="26" rx="5" fill="var(--accent-gold-soft)" stroke="var(--accent-gold)" stroke-opacity="0.5" stroke-width="1"/>
+                                    <text x="70" y="141" fill="var(--accent-gold)">Safety</text>
+
+                                    <text x="119" y="141" fill="var(--text-muted)">&gt;</text>
+
+                                    <rect x="128" y="124" width="76" height="26" rx="5" fill="var(--accent-cyan-soft)" stroke="var(--border-accent)" stroke-opacity="0.5" stroke-width="1"/>
+                                    <text x="166" y="141" fill="var(--accent-cyan-light)">Style</text>
+
+                                    <text x="213" y="141" fill="var(--text-muted)">&gt;</text>
+
+                                    <rect x="222" y="124" width="76" height="26" rx="5" fill="var(--bg-surface-alt)" stroke="var(--border-color)" stroke-width="1"/>
+                                    <text x="260" y="141" fill="var(--text-secondary)">Arch</text>
+
+                                    <text x="307" y="141" fill="var(--text-muted)">&gt;</text>
+
+                                    <rect x="316" y="124" width="78" height="26" rx="5" fill="var(--bg-surface-alt)" stroke="var(--border-color)" stroke-width="1"/>
+                                    <text x="355" y="141" fill="var(--text-secondary)">Clean</text>
+                                </g>
+
+                                <!-- Connector to Layer 2 -->
+                                <line x1="210" y1="162" x2="210" y2="181" stroke="var(--accent-cyan-light)" stroke-width="2"/>
+                                <polygon points="205,178 215,178 210,186" fill="var(--accent-cyan-light)"/>
+                                <text x="222" y="177" font-family="JetBrains Mono, monospace" font-size="10.5" fill="var(--text-muted)">on-demand load</text>
+
+                                <!-- LAYER 2: Skills + Live TIA MCP -->
+                                <rect x="14" y="188" width="392" height="122" rx="10" fill="var(--bg-card)" stroke="var(--border-color)" stroke-width="1.4"/>
+                                <rect x="14" y="188" width="6" height="122" rx="3" fill="var(--accent-cyan)"/>
+                                <text x="30" y="210" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700" fill="var(--accent-cyan-light)">LAYER 2 · SKILLS &amp; LIVE MCP</text>
+
+                                <!-- 2x2 Skill Modules -->
+                                <g font-family="JetBrains Mono, monospace" font-size="11" font-weight="600">
+                                    <rect x="30" y="220" width="176" height="26" rx="5" fill="var(--bg-surface-alt)" stroke="var(--border-color)" stroke-width="1"/>
+                                    <circle cx="42" cy="233" r="3.5" fill="var(--accent-cyan-light)"/>
+                                    <text x="52" y="237" fill="var(--text-primary)">SCL Author</text>
+
+                                    <rect x="216" y="220" width="178" height="26" rx="5" fill="var(--bg-surface-alt)" stroke="var(--border-color)" stroke-width="1"/>
+                                    <circle cx="228" cy="233" r="3.5" fill="var(--accent-gold)"/>
+                                    <text x="238" y="237" fill="var(--text-primary)">Safety Review</text>
+
+                                    <rect x="30" y="252" width="176" height="26" rx="5" fill="var(--bg-surface-alt)" stroke="var(--border-color)" stroke-width="1"/>
+                                    <circle cx="42" cy="265" r="3.5" fill="var(--accent-cyan-light)"/>
+                                    <text x="52" y="269" fill="var(--text-primary)">WinCC Unified</text>
+
+                                    <rect x="216" y="252" width="178" height="26" rx="5" fill="var(--bg-surface-alt)" stroke="var(--border-color)" stroke-width="1"/>
+                                    <circle cx="228" cy="265" r="3.5" fill="var(--accent-green)"/>
+                                    <text x="238" y="269" fill="var(--text-primary)">Code Audit CLI</text>
+                                </g>
+
+                                <!-- Live TIA Portal MCP Bridge -->
+                                <rect x="30" y="283" width="364" height="20" rx="5" fill="var(--accent-green-soft)" stroke="var(--accent-green-border)" stroke-width="1"/>
+                                <circle cx="43" cy="293" r="3.5" fill="var(--accent-green)"/>
+                                <text x="54" y="297" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="700" fill="var(--accent-green)">TIA Portal MCP</text>
+                                <text x="384" y="297" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="10" fill="var(--text-secondary)">Live Project Bridge</text>
+
+                                <!-- Connector to Layer 3 -->
+                                <line x1="210" y1="310" x2="210" y2="328" stroke="var(--accent-cyan-light)" stroke-width="2"/>
+                                <polygon points="205,325 215,325 210,333" fill="var(--accent-cyan-light)"/>
+                                <text x="222" y="324" font-family="JetBrains Mono, monospace" font-size="10.5" fill="var(--text-muted)">references</text>
+
+                                <!-- LAYER 3: Distilled Knowledge Base -->
+                                <rect x="14" y="335" width="392" height="77" rx="10" fill="var(--bg-card)" stroke="var(--border-color)" stroke-width="1.4"/>
+                                <rect x="14" y="335" width="6" height="77" rx="3" fill="var(--accent-green)"/>
+                                <text x="30" y="356" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700" fill="var(--accent-green)">LAYER 3 · KNOWLEDGE BASE</text>
+
+                                <g font-family="JetBrains Mono, monospace" font-size="11" font-weight="700" text-anchor="middle">
+                                    <rect x="30" y="366" width="114" height="34" rx="6" fill="var(--bg-surface-alt)" stroke="var(--border-color)" stroke-width="1"/>
+                                    <text x="87" y="387" fill="var(--text-primary)">Safety Guide</text>
+
+                                    <rect x="154" y="366" width="114" height="34" rx="6" fill="var(--bg-surface-alt)" stroke="var(--border-color)" stroke-width="1"/>
+                                    <text x="211" y="387" fill="var(--text-primary)">Style &amp; HMI</text>
+
+                                    <rect x="278" y="366" width="116" height="34" rx="6" fill="var(--bg-surface-alt)" stroke="var(--border-color)" stroke-width="1"/>
+                                    <text x="336" y="387" fill="var(--accent-cyan-light)">Clean Code</text>
+                                </g>
+                            </svg>
                         </div>
                         <div class="deliverable-tech oss-panel-tags">
                             <span>Antigravity</span><span>MCP</span><span>TIA Portal</span><span>SCL</span><span>STEP 7 Safety</span><span>WinCC Unified</span><span>Python CLI</span>
@@ -287,25 +420,29 @@
                 <!-- Repo 2: TiaUnitTest -->
                 <article class="oss-featured-card oss-featured-card-alt">
                     <div class="oss-featured-main">
-                        <div class="oss-meta-row">
-                            <span class="oss-pill oss-pill-test"><i class="fa-solid fa-vial-circle-check"></i> Open-Source PLC Unit Testing</span>
-                            <span class="oss-pill oss-pill-poc">PoC v0.1.x</span>
-                            <span class="oss-pill">MIT License</span>
-                            <span class="oss-pill">S7-1500 &amp; S7-1200 G2</span>
+                        <div class="project-brand-row">
+                            <img src="assets/logo-tiaunittest.png" alt="TiaUnitTest project logo" class="project-logo-img" width="52" height="52">
+                            <div class="project-brand-meta">
+                                <div class="oss-meta-row">
+                                    <span class="oss-pill oss-pill-test"><i class="fa-solid fa-vial-circle-check"></i> Open-Source PLC Unit Testing</span>
+                                    <span class="oss-pill">MIT License</span>
+                                    <span class="oss-pill">S7-1500 &amp; S7-1200 G2</span>
+                                </div>
+                                <h3 class="oss-featured-title">
+                                    <a href="https://github.com/LasseHedeby/TiaUnitTest" target="_blank" rel="noopener noreferrer">
+                                        TiaUnitTest (<code>tiaut</code>)
+                                    </a>
+                                </h3>
+                            </div>
                         </div>
-                        <h3 class="oss-featured-title">
-                            <a href="https://github.com/LasseHedeby/TiaUnitTest" target="_blank" rel="noopener noreferrer">
-                                TiaUnitTest (<code>tiaut</code>)
-                            </a>
-                        </h3>
                         <p class="oss-featured-desc">
-                            A cross-platform (<strong>Linux, Windows &amp; macOS</strong>) open-source unit testing framework for <strong>Siemens SIMATIC S7-1500 &amp; S7-1200 G2</strong> PLCs backed by <strong>S7-PLCSIM Advanced V8.0+</strong> — built as an open-source, CI- and AI-agent-friendly alternative to TIA Portal Test Suite.
+                            A cross-platform (<strong>Linux, Windows &amp; macOS</strong>) open-source unit testing framework for <strong>Siemens SIMATIC S7-1500 &amp; S7-1200 G2</strong> PLCs backed by <strong>S7-PLCSIM Advanced</strong> — built as an open-source, CI- and AI-agent-friendly alternative to TIA Portal Test Suite.
                         </p>
                         <div class="deliverable-highlights">
-                            <div class="d-highlight"><i class="fa-solid fa-check"></i><span><strong>Deterministic Cycle &amp; Virtual-Time Stepping:</strong> Boots CPUs in <code>SingleStep_C</code> at Cycle 0; steps exact OB1 scans (<code>run_cycles</code>) or load-immune virtual time (<code>run_time</code>).</span></div>
-                            <div class="d-highlight"><i class="fa-solid fa-check"></i><span><strong>Declarative YAML &amp; Code-First <code>pytest</code>:</strong> Run <code>*.tiaut.yaml</code> suites or <code>pytest-tiaut</code> tests across up to 16 parallel virtual PLCs with JUnit XML &amp; JSON reports.</span></div>
-                            <div class="d-highlight"><i class="fa-solid fa-check"></i><span><strong>Automated SCL Test Harness Generator (<code>tiaut gen-harness</code>):</strong> Parses standalone <code>.scl</code> FBs/FCs and emits Clean Code (<code>CC001</code>–<code>CC032</code>) compliant test harnesses without modifying production blocks.</span></div>
-                            <div class="d-highlight"><i class="fa-solid fa-check"></i><span><strong>Linux-First Remote Execution &amp; Offline Mock:</strong> Runs over TLS + Bearer-auth gRPC to a standalone .NET 11 Windows simulation agent with SHA-256 VSMC caching and a built-in <code>--mock</code> agent for offline dev/CI.</span></div>
+                            <div class="d-highlight"><i class="fa-solid fa-check"></i><span><strong>Deterministic Cycle &amp; Virtual-Time Stepping:</strong> Boots CPUs in single-step mode at Cycle 0; steps exact OB1 scans (<code>run_cycles</code>) or load-immune virtual time (<code>run_time</code>).</span></div>
+                            <div class="d-highlight"><i class="fa-solid fa-check"></i><span><strong>Declarative YAML &amp; Code-First <code>pytest</code>:</strong> Run <code>*.tiaut.yaml</code> suites or <code>pytest-tiaut</code> tests across parallel virtual PLCs with JUnit XML &amp; JSON CI reports.</span></div>
+                            <div class="d-highlight"><i class="fa-solid fa-check"></i><span><strong>Automated SCL Test Harness Generator (<code>tiaut gen-harness</code>):</strong> Parses standalone <code>.scl</code> FBs/FCs and emits Clean Code compliant test harnesses without modifying production blocks.</span></div>
+                            <div class="d-highlight"><i class="fa-solid fa-check"></i><span><strong>Linux-First Remote Execution &amp; Offline Mock:</strong> Runs over TLS + Bearer-auth gRPC to a standalone .NET Windows simulation agent with SHA-256 VSMC caching and a built-in <code>--mock</code> mode for offline dev/CI.</span></div>
                         </div>
                         <div class="oss-actions">
                             <a href="https://github.com/LasseHedeby/TiaUnitTest" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
@@ -317,32 +454,99 @@
                         </div>
                     </div>
 
-                    <div class="oss-architecture-panel" aria-label="TiaUnitTest remote gRPC simulation architecture">
+                    <div class="oss-architecture-panel" aria-label="TiaUnitTest cross-platform gRPC simulation architecture diagram">
                         <div class="arch-panel-header">
                             <i class="fa-solid fa-network-wired"></i>
                             <span>Cross-Platform gRPC Architecture</span>
                         </div>
-                        <div class="arch-stack">
-                            <div class="arch-layer">
-                                <span class="arch-step">Linux / Windows / macOS</span>
-                                <strong><code>tiaut</code> CLI, YAML &amp; <code>pytest-tiaut</code></strong>
-                                <p>Declarative <code>*.tiaut.yaml</code> suites, <code>pytest</code> fixtures, JUnit XML, &amp; <code>gen-harness</code>.</p>
-                            </div>
-                            <div class="arch-connector" aria-hidden="true"><i class="fa-solid fa-arrows-up-down"></i></div>
-                            <div class="arch-layer">
-                                <span class="arch-step">Transport</span>
-                                <strong>gRPC / Protobuf (HTTP/2 + TLS)</strong>
-                                <p>Batched <code>ExecuteStep</code> RPCs, Bearer auth, &amp; SHA-256 VSMC archive streaming.</p>
-                            </div>
-                            <div class="arch-connector" aria-hidden="true"><i class="fa-solid fa-arrows-up-down"></i></div>
-                            <div class="arch-layer">
-                                <span class="arch-step">Windows x64 Sim Host</span>
-                                <strong><code>TiaUt.Agent.Host.exe</code> (.NET 11)</strong>
-                                <p>Dynamic PLCSIM Advanced V8.0+ API loader managing up to 16 isolated virtual PLCs.</p>
-                            </div>
+                        <div class="arch-diagram-wrap">
+                            <svg viewBox="0 0 420 424" class="arch-diagram-svg" role="img" aria-label="TiaUnitTest cross-platform architecture diagram: Linux, Windows, or macOS client running YAML and pytest suites through tiaut CLI over TLS gRPC/Protobuf to a Windows x64 Simulation Host running the .NET Agent, VSMC Cache, and parallel PLCSIM Advanced virtual PLCs">
+                                <defs>
+                                    <pattern id="arch-dots-2" width="16" height="16" patternUnits="userSpaceOnUse">
+                                        <circle cx="2" cy="2" r="0.9" fill="var(--border-color)" />
+                                    </pattern>
+                                </defs>
+                                <rect width="420" height="424" rx="10" fill="var(--bg-dark)" />
+                                <rect width="420" height="424" rx="10" fill="url(#arch-dots-2)" opacity="0.65" />
+
+                                <!-- TOP ZONE: Cross-Platform Client -->
+                                <rect x="14" y="12" width="392" height="122" rx="10" fill="var(--bg-surface-alt)" fill-opacity="0.55" stroke="var(--border-accent)" stroke-opacity="0.65" stroke-width="1.3" stroke-dasharray="6 4"/>
+                                <text x="28" y="34" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700" fill="var(--accent-cyan-light)">CLIENT · LINUX / WIN / macOS</text>
+
+                                <!-- YAML + pytest + gen-harness -->
+                                <g font-family="JetBrains Mono, monospace" font-size="11" font-weight="700" text-anchor="middle">
+                                    <rect x="28" y="45" width="114" height="32" rx="6" fill="var(--bg-card)" stroke="var(--border-color)" stroke-width="1.2"/>
+                                    <text x="85" y="65" fill="var(--text-primary)">YAML Suites</text>
+
+                                    <rect x="152" y="45" width="116" height="32" rx="6" fill="var(--bg-card)" stroke="var(--border-color)" stroke-width="1.2"/>
+                                    <text x="210" y="65" fill="var(--text-primary)">pytest</text>
+
+                                    <rect x="278" y="45" width="114" height="32" rx="6" fill="var(--bg-card)" stroke="var(--border-color)" stroke-width="1.2"/>
+                                    <text x="335" y="65" fill="var(--accent-cyan-light)">gen-harness</text>
+                                </g>
+
+                                <!-- Merge connectors -->
+                                <line x1="85" y1="77" x2="85" y2="90" stroke="var(--border-accent)" stroke-width="1.5"/>
+                                <line x1="210" y1="77" x2="210" y2="90" stroke="var(--border-accent)" stroke-width="1.5"/>
+                                <line x1="335" y1="77" x2="335" y2="90" stroke="var(--border-accent)" stroke-width="1.5"/>
+
+                                <!-- tiaut CLI bar -->
+                                <rect x="28" y="90" width="364" height="32" rx="6" fill="var(--bg-card)" stroke="var(--border-accent)" stroke-width="1.4"/>
+                                <text x="42" y="110.5" font-family="JetBrains Mono, monospace" font-size="12" font-weight="700" fill="var(--text-primary)">tiaut CLI &amp; SDK</text>
+                                <text x="380" y="110.5" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="600" fill="var(--accent-green)">JUnit · JSON</text>
+
+                                <!-- TRANSPORT BRIDGE: gRPC / Protobuf / TLS -->
+                                <line x1="184" y1="134" x2="184" y2="206" stroke="var(--accent-cyan-light)" stroke-width="2.2"/>
+                                <polygon points="179,199 189,199 184,208" fill="var(--accent-cyan-light)"/>
+                                <line x1="236" y1="142" x2="236" y2="210" stroke="var(--accent-green)" stroke-width="2.2"/>
+                                <polygon points="231,144 241,144 236,136" fill="var(--accent-green)"/>
+
+                                <rect x="34" y="150" width="352" height="44" rx="22" fill="var(--bg-card)" stroke="var(--accent-green-border)" stroke-width="1.5"/>
+                                <circle cx="56" cy="172" r="4.5" fill="var(--accent-green)"/>
+                                <text x="216" y="168.5" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="12" font-weight="700" fill="var(--accent-cyan-light)">gRPC / Protobuf (TLS)</text>
+                                <text x="216" y="185" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10.2" fill="var(--text-secondary)">Bearer Auth · Step RPC · VSMC</text>
+
+                                <!-- BOTTOM ZONE: Windows x64 Simulation Host -->
+                                <rect x="14" y="210" width="392" height="202" rx="10" fill="var(--bg-surface-alt)" fill-opacity="0.55" stroke="var(--accent-green-border)" stroke-width="1.3" stroke-dasharray="6 4"/>
+                                <text x="28" y="232" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700" fill="var(--accent-green)">WINDOWS x64 SIM HOST (.NET)</text>
+
+                                <!-- Agent Host + VSMC Cache -->
+                                <rect x="28" y="244" width="224" height="38" rx="6" fill="var(--bg-card)" stroke="var(--border-color)" stroke-width="1.2"/>
+                                <text x="140" y="267.5" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11.5" font-weight="700" fill="var(--text-primary)">TiaUt Simulation Agent</text>
+
+                                <rect x="262" y="244" width="130" height="38" rx="6" fill="var(--bg-card)" stroke="var(--border-color)" stroke-width="1.2"/>
+                                <text x="327" y="267.5" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700" fill="var(--accent-cyan-light)">VSMC Cache</text>
+
+                                <!-- Dynamic Driver Bar -->
+                                <line x1="210" y1="282" x2="210" y2="296" stroke="var(--accent-green)" stroke-width="1.8"/>
+                                <rect x="28" y="296" width="364" height="30" rx="6" fill="var(--bg-card)" stroke="var(--border-color)" stroke-width="1.2"/>
+                                <text x="210" y="315.5" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11" font-weight="600" fill="var(--text-secondary)">PLCSIM Advanced Dynamic Driver</text>
+
+                                <!-- Fan-out lines to Virtual PLCs -->
+                                <line x1="88" y1="326" x2="88" y2="340" stroke="var(--accent-green)" stroke-width="1.6"/>
+                                <line x1="210" y1="326" x2="210" y2="340" stroke="var(--accent-green)" stroke-width="1.6"/>
+                                <line x1="332" y1="326" x2="332" y2="340" stroke="var(--border-color)" stroke-width="1.6" stroke-dasharray="3 3"/>
+
+                                <!-- 3 Parallel Virtual PLC Cards (larger & cleaner!) -->
+                                <g font-family="JetBrains Mono, monospace">
+                                    <rect x="28" y="340" width="114" height="56" rx="6" fill="var(--bg-card)" stroke="var(--accent-green-border)" stroke-width="1.3"/>
+                                    <circle cx="43" cy="357" r="3.5" fill="var(--accent-green)"/>
+                                    <text x="53" y="361" font-size="11" font-weight="700" fill="var(--text-primary)">PLC #1</text>
+                                    <text x="85" y="382" text-anchor="middle" font-size="10" fill="var(--accent-cyan-light)">S7-1500</text>
+
+                                    <rect x="153" y="340" width="114" height="56" rx="6" fill="var(--bg-card)" stroke="var(--accent-green-border)" stroke-width="1.3"/>
+                                    <circle cx="168" cy="357" r="3.5" fill="var(--accent-green)"/>
+                                    <text x="178" y="361" font-size="11" font-weight="700" fill="var(--text-primary)">PLC #2</text>
+                                    <text x="210" y="382" text-anchor="middle" font-size="10" fill="var(--accent-cyan-light)">S7-1200 G2</text>
+
+                                    <rect x="278" y="340" width="114" height="56" rx="6" fill="var(--bg-card)" fill-opacity="0.65" stroke="var(--border-color)" stroke-width="1.2" stroke-dasharray="5 3"/>
+                                    <text x="335" y="364" text-anchor="middle" font-size="12" font-weight="700" fill="var(--text-secondary)">+ Parallel</text>
+                                    <text x="335" y="383" text-anchor="middle" font-size="10" fill="var(--text-muted)">Isolated Pool</text>
+                                </g>
+                            </svg>
                         </div>
                         <div class="deliverable-tech oss-panel-tags">
-                            <span>Python 3.11+</span><span>pytest</span><span>.NET 11</span><span>gRPC</span><span>PLCSIM Adv V8+</span><span>YAML DSL</span>
+                            <span>Python</span><span>pytest</span><span>.NET</span><span>gRPC</span><span>PLCSIM Advanced</span><span>YAML DSL</span>
                         </div>
                     </div>
                 </article>
@@ -364,7 +568,7 @@
                 <div class="library-standards-bar" aria-label="Shared SIMATIC library engineering standards">
                     <div class="std-item"><i class="fa-solid fa-code"></i><span>Pure SCL (S7-1500)</span></div>
                     <div class="std-item"><i class="fa-solid fa-ban"></i><span>No <code>Variant</code>, Recursion, or <code>%M</code></span></div>
-                    <div class="std-item"><i class="fa-solid fa-shield-halved"></i><span>Style Guide V2.1.0 &amp; <code>CC001–CC032</code></span></div>
+                    <div class="std-item"><i class="fa-solid fa-shield-halved"></i><span>Siemens Style Guide &amp; Clean Code</span></div>
                     <div class="std-item"><i class="fa-solid fa-check-double"></i><span>CI Linted &amp; Testable</span></div>
                     <div class="std-item"><i class="fa-solid fa-book-open"></i><span>Web Docs, PDF &amp; TIA <code>Shift+F1</code></span></div>
                 </div>
@@ -373,18 +577,74 @@
                     <!-- Library #1: simatic-protobuf (LProto) -->
                     <article class="library-card library-card-featured">
                         <div>
-                            <div class="deliverable-header">
-                                <span class="category-badge"><i class="fa-solid fa-microchip"></i> Prefix: <code>LProto_</code></span>
-                                <div class="badge-group">
-                                    <span class="oss-pill oss-pill-poc">PoC v0.1.x</span>
-                                    <span class="scope-badge">MIT · S7-1500</span>
+                            <div class="project-brand-row library-brand-row">
+                                <img src="assets/logo-lproto.png" alt="simatic-protobuf LProto logo" class="project-logo-img" width="52" height="52">
+                                <div class="project-brand-meta">
+                                    <div class="deliverable-header library-header-tight">
+                                        <span class="category-badge"><i class="fa-solid fa-microchip"></i> Prefix: <code>LProto_</code></span>
+                                        <div class="badge-group">
+                                            <span class="scope-badge">MIT · S7-1500</span>
+                                        </div>
+                                    </div>
+                                    <h3>
+                                        <a href="https://github.com/LasseHedeby/simatic-protobuf" target="_blank" rel="noopener noreferrer">
+                                            simatic-protobuf (<code>LProto</code>)
+                                        </a>
+                                    </h3>
                                 </div>
                             </div>
-                            <h3>
-                                <a href="https://github.com/LasseHedeby/simatic-protobuf" target="_blank" rel="noopener noreferrer">
-                                    simatic-protobuf (<code>LProto</code>)
-                                </a>
-                            </h3>
+
+                            <!-- TIA-Style PLCopen FB Schematic Graphic (larger readable typography) -->
+                            <div class="svg-schematic-box" aria-label="LProto PLCopen Function Block schematic">
+                                <svg viewBox="0 0 560 156" class="svg-schematic" role="img" aria-hidden="true">
+                                    <defs>
+                                        <pattern id="lproto-dots" width="16" height="16" patternUnits="userSpaceOnUse">
+                                            <circle cx="2" cy="2" r="0.9" fill="var(--border-color)" />
+                                        </pattern>
+                                    </defs>
+                                    <rect width="560" height="156" rx="10" fill="var(--bg-surface-alt)" />
+                                    <rect width="560" height="156" rx="10" fill="url(#lproto-dots)" opacity="0.8" />
+
+                                    <!-- Left Input Pins -->
+                                    <g font-family="JetBrains Mono, monospace" font-size="12" fill="var(--text-secondary)">
+                                        <text x="14" y="54">execute</text>
+                                        <line x1="88" y1="50" x2="128" y2="50" stroke="var(--accent-cyan-light)" stroke-width="2"/>
+                                        <circle cx="128" cy="50" r="3.5" fill="var(--accent-cyan-light)"/>
+
+                                        <text x="14" y="88">fields[*]</text>
+                                        <line x1="88" y1="84" x2="128" y2="84" stroke="var(--accent-cyan-light)" stroke-width="2"/>
+                                        <circle cx="128" cy="84" r="3.5" fill="var(--accent-cyan-light)"/>
+
+                                        <text x="14" y="122">chunkSize</text>
+                                        <line x1="88" y1="118" x2="128" y2="118" stroke="var(--accent-cyan-light)" stroke-width="2"/>
+                                        <circle cx="128" cy="118" r="3.5" fill="var(--accent-cyan-light)"/>
+                                    </g>
+
+                                    <!-- Center PLC Function Block -->
+                                    <rect x="130" y="16" width="224" height="124" rx="8" fill="var(--bg-card)" stroke="var(--border-accent)" stroke-width="1.8"/>
+                                    <rect x="130" y="16" width="224" height="30" rx="8" fill="var(--accent-cyan-soft)"/>
+                                    <line x1="130" y1="46" x2="354" y2="46" stroke="var(--border-accent)" stroke-opacity="0.5" stroke-width="1.2"/>
+                                    <text x="242" y="35.5" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="12.5" font-weight="700" fill="var(--accent-cyan-light)">FB LProto_Encode</text>
+                                    <text x="242" y="75" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="12" font-weight="600" fill="var(--text-primary)">Pure SCL · Proto3</text>
+                                    <text x="242" y="98" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11" fill="var(--text-muted)">OB1-Safe · No Variant</text>
+                                    <rect x="174" y="110" width="136" height="20" rx="4" fill="var(--accent-green-soft)" stroke="var(--accent-green-border)" stroke-width="1"/>
+                                    <text x="242" y="124" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="700" fill="var(--accent-green)">PLCopen Async</text>
+
+                                    <!-- Right Output Pins + Wire Output -->
+                                    <g font-family="JetBrains Mono, monospace" font-size="12" fill="var(--text-secondary)">
+                                        <circle cx="356" cy="50" r="3.5" fill="var(--accent-green)"/>
+                                        <line x1="356" y1="50" x2="390" y2="50" stroke="var(--accent-green)" stroke-width="2"/>
+                                        <text x="398" y="54" font-weight="600" fill="var(--accent-green)">done / status</text>
+
+                                        <circle cx="356" cy="96" r="3.5" fill="var(--accent-cyan-light)"/>
+                                        <line x1="356" y1="96" x2="390" y2="96" stroke="var(--accent-cyan-light)" stroke-width="2"/>
+                                        <rect x="394" y="74" width="152" height="52" rx="6" fill="var(--bg-card)" stroke="var(--border-color)" stroke-width="1.3"/>
+                                        <text x="406" y="94" font-size="10.5" fill="var(--text-muted)">buffer[0..N]</text>
+                                        <text x="406" y="115" font-size="12" font-weight="700" fill="var(--accent-cyan-light)">08 96 01 12 04</text>
+                                    </g>
+                                </svg>
+                            </div>
+
                             <p class="deliverable-desc">
                                 Deterministic, TIA Portal-native <strong>Protocol Buffers (<code>proto3</code>)</strong> wire-format encoder and decoder library written in pure SCL for Siemens SIMATIC S7-1500 PLCs.
                             </p>
@@ -415,11 +675,24 @@
 
                     <!-- Upcoming Libraries Placeholder Card -->
                     <aside class="library-upcoming-card" aria-label="Upcoming SIMATIC PLC libraries">
-                        <div class="upcoming-icon"><i class="fa-solid fa-cubes-stacked"></i></div>
+                        <div class="upcoming-visual" aria-hidden="true">
+                            <svg viewBox="0 0 280 120" class="upcoming-svg">
+                                <rect x="12" y="16" width="80" height="88" rx="8" fill="var(--bg-card)" stroke="var(--accent-cyan-light)" stroke-width="1.6"/>
+                                <text x="52" y="54" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="13" font-weight="700" fill="var(--accent-cyan-light)">LProto</text>
+                                <text x="52" y="76" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11" fill="var(--accent-green)">Proto3</text>
+
+                                <rect x="100" y="16" width="80" height="88" rx="8" fill="var(--bg-card)" fill-opacity="0.55" stroke="var(--border-color)" stroke-width="1.5" stroke-dasharray="5 4"/>
+                                <text x="140" y="55" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="12.5" font-weight="700" fill="var(--text-secondary)">L&lt;Next&gt;</text>
+                                <text x="140" y="76" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10.5" fill="var(--text-muted)">Planned</text>
+
+                                <rect x="188" y="16" width="80" height="88" rx="8" fill="var(--bg-card)" fill-opacity="0.3" stroke="var(--border-color)" stroke-width="1.5" stroke-dasharray="5 4"/>
+                                <text x="228" y="68" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="22" font-weight="700" fill="var(--text-muted)">+</text>
+                            </svg>
+                        </div>
                         <span class="upcoming-prefix">L&lt;Next&gt;_*</span>
                         <h3>More SIMATIC Libraries Coming Soon</h3>
                         <p>
-                            <code>LProto</code> is the first entry in this open-source SIMATIC library shelf. Upcoming libraries will follow the same foundation: pure deterministic SCL, Siemens Style Guide V2.1.0 &amp; Clean Code compliance, automated <code>TiaUnitTest</code> verification, and native TIA Portal <code>Shift+F1</code> documentation.
+                            <code>LProto</code> is the first entry in this open-source SIMATIC library shelf. Upcoming libraries will follow the same foundation: pure deterministic SCL, Siemens Style Guide &amp; Clean Code compliance, automated <code>TiaUnitTest</code> verification, and native TIA Portal <code>Shift+F1</code> documentation.
                         </p>
                         <div class="upcoming-footer">
                             <a href="https://github.com/LasseHedeby" target="_blank" rel="noopener noreferrer" class="oss-card-link">
@@ -444,10 +717,33 @@
 
                 <div class="oss-grid oss-grid-two">
                     <!-- machinery-logging-platform -->
-                    <article class="oss-card">
+                    <article class="oss-card oss-card-illustrated">
                         <div>
+                            <div class="project-banner" aria-hidden="true">
+                                <svg viewBox="0 0 460 116" class="project-banner-svg">
+                                    <rect width="460" height="116" rx="8" fill="var(--bg-surface-alt)"/>
+                                    <!-- Hash chain visual (larger readable typography) -->
+                                    <rect x="14" y="24" width="114" height="68" rx="7" fill="var(--bg-card)" stroke="var(--border-color)" stroke-width="1.3"/>
+                                    <text x="71" y="52" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11.5" font-weight="700" fill="var(--accent-cyan-light)">OPC UA</text>
+                                    <text x="71" y="74" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10.5" fill="var(--text-muted)">MQTT · Edge</text>
+
+                                    <line x1="128" y1="58" x2="150" y2="58" stroke="var(--accent-cyan-light)" stroke-width="2"/>
+                                    <polygon points="150,53 159,58 150,63" fill="var(--accent-cyan-light)"/>
+
+                                    <rect x="161" y="24" width="138" height="68" rx="7" fill="var(--bg-card)" stroke="var(--border-accent)" stroke-width="1.5"/>
+                                    <text x="230" y="52" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="12" font-weight="700" fill="var(--text-primary)">SHA-256 Chain</text>
+                                    <text x="230" y="74" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10.5" fill="var(--accent-cyan-light)">#a4f9 → #8c12</text>
+
+                                    <line x1="299" y1="58" x2="321" y2="58" stroke="var(--accent-green)" stroke-width="2"/>
+                                    <polygon points="321,53 330,58 321,63" fill="var(--accent-green)"/>
+
+                                    <rect x="332" y="24" width="114" height="68" rx="7" fill="var(--accent-green-soft)" stroke="var(--accent-green-border)" stroke-width="1.5"/>
+                                    <text x="389" y="52" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="12" font-weight="700" fill="var(--accent-green)">Ed25519</text>
+                                    <text x="389" y="74" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10.5" fill="var(--text-secondary)">Evidence</text>
+                                </svg>
+                            </div>
                             <div class="deliverable-header">
-                                <span class="category-badge"><i class="fa-solid fa-file-shield"></i> EU 2023/1230 PoC</span>
+                                <span class="category-badge"><i class="fa-solid fa-file-shield"></i> EU 2023/1230</span>
                                 <span class="scope-badge">Apache 2.0</span>
                             </div>
                             <h3>
@@ -456,11 +752,11 @@
                                 </a>
                             </h3>
                             <p class="deliverable-desc">
-                                Open-source, tamper-evident machinery intervention logging platform built for <strong>EU Machinery Regulation (EU) 2023/1230</strong> (applying Jan 2027) and draft standard <strong>prEN 50742</strong>.
+                                Open-source, tamper-evident machinery intervention logging platform built for <strong>EU Machinery Regulation (EU) 2023/1230</strong> and draft standard <strong>prEN 50742</strong>.
                             </p>
                             <div class="deliverable-highlights">
-                                <div class="d-highlight"><i class="fa-solid fa-check"></i><span>16-service Docker Compose stack on Debian 13 with TLS syslog, MQTT, OPC UA collector, &amp; Edge store-and-forward agent.</span></div>
-                                <div class="d-highlight"><i class="fa-solid fa-check"></i><span>Split retention: 90-day operational logs in Loki plus 5+ year SHA-256 hash-chained &amp; Ed25519-signed safety chain store.</span></div>
+                                <div class="d-highlight"><i class="fa-solid fa-check"></i><span>Containerized Docker Compose stack with TLS syslog, MQTT, OPC UA collector, &amp; Edge store-and-forward agent.</span></div>
+                                <div class="d-highlight"><i class="fa-solid fa-check"></i><span>Split retention: operational logs in Loki plus long-term SHA-256 hash-chained &amp; Ed25519-signed safety chain store.</span></div>
                                 <div class="d-highlight"><i class="fa-solid fa-check"></i><span>Hardened RBAC web console with live policy dry-run and one-click offline-verifiable Authority Evidence Bundles.</span></div>
                             </div>
                         </div>
@@ -475,8 +771,41 @@
                     </article>
 
                     <!-- ha-christmas-story-2024 -->
-                    <article class="oss-card">
+                    <article class="oss-card oss-card-illustrated">
                         <div>
+                            <div class="project-banner" aria-hidden="true">
+                                <svg viewBox="0 0 460 116" class="project-banner-svg">
+                                    <rect width="460" height="116" rx="8" fill="var(--bg-surface-alt)"/>
+                                    <!-- Advent + Audio Waveform visual (larger readable typography) -->
+                                    <rect x="14" y="24" width="114" height="68" rx="7" fill="var(--accent-gold-soft)" stroke="var(--accent-gold)" stroke-opacity="0.55" stroke-width="1.4"/>
+                                    <text x="71" y="52" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="12" font-weight="700" fill="var(--accent-gold)">DEC 01–25</text>
+                                    <text x="71" y="74" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10.5" fill="var(--text-secondary)">25 Episodes</text>
+
+                                    <line x1="128" y1="58" x2="150" y2="58" stroke="var(--accent-gold)" stroke-width="1.8"/>
+
+                                    <!-- Soundwave bars -->
+                                    <rect x="152" y="24" width="156" height="68" rx="7" fill="var(--bg-card)" stroke="var(--border-color)" stroke-width="1.3"/>
+                                    <g fill="var(--accent-cyan-light)">
+                                        <rect x="168" y="50" width="6" height="16" rx="3" opacity="0.5"/>
+                                        <rect x="180" y="42" width="6" height="32" rx="3" opacity="0.8"/>
+                                        <rect x="192" y="34" width="6" height="48" rx="3"/>
+                                        <rect x="204" y="45" width="6" height="26" rx="3" opacity="0.7"/>
+                                        <rect x="216" y="37" width="6" height="42" rx="3"/>
+                                        <rect x="228" y="32" width="6" height="52" rx="3" fill="var(--accent-green)"/>
+                                        <rect x="240" y="41" width="6" height="34" rx="3"/>
+                                        <rect x="252" y="48" width="6" height="20" rx="3" opacity="0.65"/>
+                                        <rect x="264" y="38" width="6" height="40" rx="3" opacity="0.85"/>
+                                        <rect x="276" y="46" width="6" height="24" rx="3" opacity="0.7"/>
+                                        <rect x="288" y="51" width="6" height="14" rx="3" opacity="0.45"/>
+                                    </g>
+
+                                    <line x1="308" y1="58" x2="330" y2="58" stroke="var(--accent-cyan-light)" stroke-width="1.8"/>
+
+                                    <rect x="332" y="24" width="114" height="68" rx="7" fill="var(--bg-card)" stroke="var(--border-accent)" stroke-width="1.4"/>
+                                    <text x="389" y="52" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="12" font-weight="700" fill="var(--accent-cyan-light)">Nest Hub</text>
+                                    <text x="389" y="74" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10.5" fill="var(--text-muted)">HA + TTS</text>
+                                </svg>
+                            </div>
                             <div class="deliverable-header">
                                 <span class="category-badge"><i class="fa-solid fa-house-signal"></i> AI + Smart Home</span>
                                 <span class="scope-badge">Weekend Build</span>
@@ -491,7 +820,7 @@
                             </p>
                             <div class="deliverable-highlights">
                                 <div class="d-highlight"><i class="fa-solid fa-check"></i><span>LLM-authored multi-episode narrative formatted into date-indexed JSON with natural TTS pacing and daily dad jokes.</span></div>
-                                <div class="d-highlight"><i class="fa-solid fa-check"></i><span>Node-RED flow bypassing Home Assistant's 255-character entity limit to stream Google Text-to-Speech seamlessly.</span></div>
+                                <div class="d-highlight"><i class="fa-solid fa-check"></i><span>Node-RED flow bypassing Home Assistant's character entity limit to stream Google Text-to-Speech seamlessly.</span></div>
                                 <div class="d-highlight"><i class="fa-solid fa-check"></i><span>One-tap morning playback from a dedicated kitchen Nest Hub dashboard.</span></div>
                             </div>
                         </div>
@@ -536,15 +865,18 @@
                     </div>
 
                     <div class="cv-callout-card">
-                        <div class="cv-callout-icon"><i class="fa-regular fa-id-card"></i></div>
-                        <span class="section-tag">Dedicated Page</span>
-                        <h3>Looking for my Personal CV?</h3>
-                        <p>
-                            My full career history, core competencies, enterprise deliverables, certifications (CMSE®, Siemens Specialist), and a print-ready PDF view live on their own dedicated page.
-                        </p>
-                        <a href="cv.html" class="btn btn-primary btn-full">
-                            <i class="fa-regular fa-file-lines"></i> Open Personal CV
-                        </a>
+                        <img src="assets/map-image.png" alt="" class="cv-callout-watermark" aria-hidden="true">
+                        <div class="cv-callout-inner">
+                            <div class="cv-callout-icon"><i class="fa-regular fa-id-card"></i></div>
+                            <span class="section-tag">Dedicated Page</span>
+                            <h3>Looking for my Personal CV?</h3>
+                            <p>
+                                My full career history, core competencies, enterprise deliverables, certifications (CMSE®, Siemens Specialist), and a print-ready PDF view live on their own dedicated page.
+                            </p>
+                            <a href="cv.html" class="btn btn-primary btn-full">
+                                <i class="fa-regular fa-file-lines"></i> Open Personal CV
+                            </a>
+                        </div>
                     </div>
                 </div>
             </div>
@@ -569,7 +901,7 @@
         <i class="fa-solid fa-arrow-up"></i>
     </button>
 
-    <script src="script.js"></script>
+    <script src="script.js?v=5"></script>
     <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "6048a93f43214aa7a583824ce52a9a93"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>

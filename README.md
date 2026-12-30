@@ -12,7 +12,7 @@ Source repository for [**hedeby.net**](https://hedeby.net) — the personal webs
 ## Highlights
 
 - **Personal & Project-First Structure:** Focused on Lasse's open-source work rather than a corporate advisory pitch, with the full Personal CV moved onto its own dedicated page (`docs/cv.html`).
-- **Agentic AI PLC Development Section:** Dedicated showcase of the Siemens SIMATIC closed-loop AI + testing stack — [`siemens-simatic-agentic-skills`](https://github.com/LasseHedeby/siemens-simatic-agentic-skills) (`v0.3`) and [`TiaUnitTest`](https://github.com/LasseHedeby/TiaUnitTest) (`tiaut`, PoC `v0.1.x`).
+- **Agentic AI PLC Development Section:** Dedicated showcase of the Siemens SIMATIC closed-loop AI + testing stack — [`siemens-simatic-agentic-skills`](https://github.com/LasseHedeby/siemens-simatic-agentic-skills) and [`TiaUnitTest`](https://github.com/LasseHedeby/TiaUnitTest) (`tiaut`).
 - **Siemens SIMATIC PLC Libraries Catalog:** Dedicated extensible section for pure-SCL S7-1500 libraries, starting with [`simatic-protobuf`](https://github.com/LasseHedeby/simatic-protobuf) (`LProto`) and its online docs, PDF manual, and native TIA Portal `Shift+F1` help bundle.
 - **Other Open-Source Projects:** Highlights [`machinery-logging-platform`](https://github.com/LasseHedeby/machinery-logging-platform) (EU 2023/1230 & prEN 50742 PoC) and [`ha-christmas-story-2024`](https://github.com/LasseHedeby/ha-christmas-story-2024).
 - **Persistent Light & Dark Mode Selector:** Shared across both `index.html` and `cv.html` via `localStorage` with `prefers-color-scheme` detection and flash-free initial rendering.

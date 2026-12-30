@@ -32,7 +32,7 @@
 
     <!-- Favicon -->
     <link rel="icon" type="image/x-icon" href="assets/favicon.ico" />
-    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="styles.css?v=5">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
@@ -90,34 +90,43 @@
     <main id="main-content">
         <!-- CV Header / Hero -->
         <section class="hero cv-hero" id="summary">
+            <div class="hero-grid-bg" aria-hidden="true"></div>
             <div class="container hero-container">
-                <div class="hero-content">
-                    <div class="cv-breadcrumb">
-                        <a href="index.html"><i class="fa-solid fa-arrow-left"></i> Back to hedeby.net</a>
-                        <span aria-hidden="true">/</span>
-                        <span>Curriculum Vitae</span>
-                    </div>
-                    <h1 class="hero-title">Lasse Hamer Hedeby</h1>
-                    <h2 class="hero-subtitle">Senior Automation Engineer &amp; Enterprise OT Architect</h2>
-                    <p class="hero-description">
-                        Bridging executive business strategy with executable plant-floor architectures. Specialist in Siemens SIMATIC &amp; SIMOTION, Beckhoff Automation, IEC 62443 OT Cybersecurity, Unified Namespace (UNS), and OMAC PackML standardization with 20+ years of enterprise manufacturing experience — now pioneering safe, standards-compliant Agentic AI workflows for industrial automation.
-                    </p>
+                <div class="cv-hero-grid">
+                    <div class="hero-content">
+                        <div class="cv-breadcrumb">
+                            <a href="index.html"><i class="fa-solid fa-arrow-left"></i> Back to hedeby.net</a>
+                            <span aria-hidden="true">/</span>
+                            <span>Curriculum Vitae</span>
+                        </div>
+                        <h1 class="hero-title">Lasse Hamer Hedeby</h1>
+                        <h2 class="hero-subtitle">Senior Automation Engineer &amp; Enterprise OT Architect</h2>
+                        <p class="hero-description">
+                            Bridging executive business strategy with executable plant-floor architectures. Specialist in Siemens SIMATIC &amp; SIMOTION, Beckhoff Automation, IEC 62443 OT Cybersecurity, Unified Namespace (UNS), and OMAC PackML standardization with 20+ years of enterprise manufacturing experience — now pioneering safe, standards-compliant Agentic AI workflows for industrial automation.
+                        </p>
 
-                    <div class="cv-meta-bar">
-                        <span><i class="fa-solid fa-location-dot"></i> Denmark</span>
-                        <a href="mailto:lasse@hedeby.net"><i class="fa-solid fa-envelope"></i> lasse@hedeby.net</a>
-                        <a href="tel:+4551925089"><i class="fa-solid fa-phone"></i> +45 5192 5089</a>
-                        <a href="https://linkedin.com/in/lasse-hamer-hedeby" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-linkedin"></i> linkedin.com/in/lasse-hamer-hedeby</a>
-                        <a href="https://github.com/LasseHedeby" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github"></i> github.com/LasseHedeby</a>
+                        <div class="cv-meta-bar">
+                            <span><i class="fa-solid fa-location-dot"></i> Denmark</span>
+                            <a href="mailto:lasse@hedeby.net"><i class="fa-solid fa-envelope"></i> lasse@hedeby.net</a>
+                            <a href="tel:+4551925089"><i class="fa-solid fa-phone"></i> +45 5192 5089</a>
+                            <a href="https://linkedin.com/in/lasse-hamer-hedeby" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-linkedin"></i> linkedin.com/in/lasse-hamer-hedeby</a>
+                            <a href="https://github.com/LasseHedeby" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github"></i> github.com/LasseHedeby</a>
+                        </div>
+
+                        <div class="hero-actions">
+                            <button type="button" class="btn btn-primary" id="print-cv-btn">
+                                <i class="fa-solid fa-print"></i> Print / Save CV as PDF
+                            </button>
+                            <a href="index.html#agentic-plc" class="btn btn-secondary">
+                                <i class="fa-solid fa-code-branch"></i> View Open-Source Projects
+                            </a>
+                        </div>
                     </div>
 
-                    <div class="hero-actions">
-                        <button type="button" class="btn btn-primary" id="print-cv-btn">
-                            <i class="fa-solid fa-print"></i> Print / Save CV as PDF
-                        </button>
-                        <a href="index.html#agentic-plc" class="btn btn-secondary">
-                            <i class="fa-solid fa-code-branch"></i> View Open-Source Projects
-                        </a>
+                    <div class="cv-portrait-wrap">
+                        <div class="cv-portrait-frame">
+                            <img src="assets/portrait.png" alt="Portrait of Lasse Hamer Hedeby" class="cv-portrait-img" width="176" height="176">
+                        </div>
                     </div>
                 </div>
 
@@ -713,7 +722,7 @@
         <i class="fa-solid fa-arrow-up"></i>
     </button>
 
-    <script src="script.js"></script>
+    <script src="script.js?v=5"></script>
     <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "6048a93f43214aa7a583824ce52a9a93"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>
