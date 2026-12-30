@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="How I spent my Christmas holidays vibe-coding an open-source Agentic AI workflow, a cross-platform PLCSIM Advanced unit tester, and a pure-SCL Protobuf library for Siemens SIMATIC PLCs with Gemini.">
+    <meta name="author" content="Lasse Hamer Hedeby">
+    <meta name="theme-color" content="#0b1320" id="theme-color-meta">
+    <link rel="canonical" href="https://hedeby.net/blog/christmas-agentic-plc-workflow.html">
+
+    <!-- Open Graph / Social Preview -->
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://hedeby.net/blog/christmas-agentic-plc-workflow.html">
+    <meta property="og:title" content="What I Built Over the Christmas Holidays: Vibe-Coding an Agentic AI Workflow for Siemens SIMATIC PLCs">
+    <meta property="og:description" content="Turning a long-brewing idea into three open-source Siemens SIMATIC repos with Gemini doing the heavy coding while I acted as mentor, architect, and tester.">
+    <meta property="og:image" content="https://hedeby.net/assets/blog-christmas-plc-hero.jpg">
+
+    <!-- Twitter / X Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="What I Built Over the Christmas Holidays: Vibe-Coding an Agentic AI Workflow for Siemens SIMATIC PLCs">
+    <meta name="twitter:description" content="Agentic AI skills, open-source PLCSIM Advanced unit testing, and pure-SCL Protobuf for Siemens SIMATIC — built with Gemini as coding partner and me as mentor and tester.">
+    <meta name="twitter:image" content="https://hedeby.net/assets/blog-christmas-plc-hero.jpg">
+
+    <title>What I Built Over the Christmas Holidays — Lasse Hamer Hedeby</title>
+
+    <!-- Prevent flash of wrong theme before CSS renders -->
+    <script>
+        (function () {
+            try {
+                var stored = localStorage.getItem('hedeby-theme');
+                var prefersLight = window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches;
+                var theme = stored || (prefersLight ? 'light' : 'dark');
+                document.documentElement.setAttribute('data-theme', theme);
+                var meta = document.getElementById('theme-color-meta');
+                if (meta) meta.setAttribute('content', theme === 'light' ? '#f8fafc' : '#0b1320');
+            } catch (e) {}
+        })();
+    </script>
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="../assets/favicon.ico" />
+    <link rel="stylesheet" href="../styles.css?v=6">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="page-article">
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <!-- Navigation Bar -->
+    <header class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="../index.html" class="nav-logo">
+                <span class="logo-accent">&lt;</span>Lasse Hedeby<span class="logo-accent">/&gt;</span>
+            </a>
+
+            <nav class="nav-menu" id="nav-menu" aria-label="Primary navigation">
+                <a href="../index.html#agentic-plc" class="nav-link">Agentic PLC</a>
+                <a href="../index.html#plc-libraries" class="nav-link">PLC Libraries</a>
+                <a href="../index.html#projects" class="nav-link">Projects</a>
+                <a href="index.html" class="nav-link active">Blog</a>
+                <a href="../index.html#about" class="nav-link">About</a>
+                <a href="../cv.html" class="nav-link nav-link-cv">CV <i class="fa-solid fa-arrow-right"></i></a>
+            </nav>
+
+            <div class="nav-controls">
+                <button
+                    type="button"
+                    class="theme-toggle"
+                    id="theme-toggle"
+                    aria-label="Switch to light mode"
+                    aria-pressed="false"
+                    title="Toggle light / dark mode"
+                >
+                    <span class="theme-toggle-track" aria-hidden="true">
+                        <i class="fa-solid fa-moon theme-icon-moon"></i>
+                        <i class="fa-solid fa-sun theme-icon-sun"></i>
+                    </span>
+                    <span class="theme-toggle-label" id="theme-toggle-label">Dark</span>
+                </button>
+
+                <button
+                    type="button"
+                    class="mobile-toggle"
+                    id="mobile-toggle"
+                    aria-label="Toggle navigation"
+                    aria-expanded="false"
+                    aria-controls="nav-menu"
+                >
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main id="main-content">
+        <article class="article-wrapper">
+            <!-- Article Header -->
+            <header class="article-header">
+                <div class="hero-grid-bg" aria-hidden="true"></div>
+                <div class="container article-container">
+                    <div class="cv-breadcrumb">
+                        <a href="index.html"><i class="fa-solid fa-arrow-left"></i> All Blog Posts</a>
+                        <span aria-hidden="true">/</span>
+                        <span>Christmas Holiday Build</span>
+                    </div>
+
+                    <div class="blog-meta article-top-meta">
+                        <span><i class="fa-regular fa-calendar"></i> December 30, 2026</span>
+                        <span><i class="fa-regular fa-clock"></i> ~6 min read</span>
+                    </div>
+
+                    <h1 class="article-title">
+                        What I Built Over the Christmas Holidays: Vibe-Coding an Agentic AI Workflow for Siemens SIMATIC PLCs
+                    </h1>
+
+                    <p class="article-lead">
+                        Turning a long-brewing idea into three connected open-source repositories — an AI skills framework, a cross-platform PLCSIM Advanced unit tester, and a pure-SCL Protocol Buffers library — with Gemini doing the heavy coding while I acted as mentor, architect, and tester.
+                    </p>
+
+                    <div class="article-author-bar">
+                        <img src="../assets/portrait.png" alt="Portrait of Lasse Hamer Hedeby" class="article-author-avatar" width="44" height="44">
+                        <div>
+                            <strong>Lasse Hamer Hedeby</strong>
+                            <span>Automation Engineer &amp; Open-Source Builder</span>
+                        </div>
+                    </div>
+
+                    <figure class="article-hero-figure">
+                        <img src="../assets/blog-christmas-plc-hero.jpg" alt="Illustrated Scandinavian winter holiday workbench with a Siemens-style DIN-rail PLC, laptop code screen, AI spark node, green test checkmark shield, steaming mug, and warm holiday lights" class="article-hero-img">
+                        <figcaption>Quiet Christmas mornings, hot coffee, a virtual PLC, and an AI coding partner — turning a long-running idea into working open-source code.</figcaption>
+                    </figure>
+                </div>
+            </header>
+
+            <!-- Article Prose -->
+            <div class="container article-container article-body">
+                <p>
+                    Most people use the quiet days between Christmas and New Year to slow down, eat leftovers, and catch up on movies. I did a fair bit of that too — and in the quiet hours in between, I finally sat down and built something that had been brewing in the back of my head for a long time.
+                </p>
+
+                <p>
+                    If you work with industrial automation and Siemens SIMATIC PLCs, you probably recognize the gap between modern software engineering and everyday PLC development. In the IT world, developers have Git-native workflows, strict linters, automated unit testing on every commit, and AI coding agents that can draft and refactor code in minutes. In the PLC world, we still spend too much time writing repetitive SCL boilerplate, checking style rules manually, and clicking through simulation tables by hand.
+                </p>
+
+                <p>
+                    My Christmas goal was simple: <strong>what would a genuinely useful, standards-compliant Agentic AI workflow for Siemens SIMATIC actually look like — and can I prove it works on a real, non-trivial PLC library?</strong>
+                </p>
+
+                <h2>Honest Note: Vibe-Coded with Gemini (Me as Mentor &amp; Tester)</h2>
+
+                <div class="article-callout">
+                    <div class="article-callout-icon"><i class="fa-solid fa-handshake-angle"></i></div>
+                    <div>
+                        <h4>How This Was Actually Built</h4>
+                        <p>
+                            Even though I have been brewing on these ideas, Siemens standards, and PLC testing architectures for a long time, the actual heavy lifting of writing Python CLIs, a .NET gRPC simulation host, SCL blocks, linters, and documentation was <strong>vibe-coded with Gemini</strong>. My role in the process was being the <strong>mentor, architect, reviewer, and tester</strong>.
+                        </p>
+                    </div>
+                </div>
+
+                <p>
+                    I want to be completely transparent about that, because I think it is actually the most interesting part of the whole experiment. Building three cross-language repositories — spanning IEC 61131-3 SCL, Python, .NET, gRPC/Protobuf, YAML DSLs, and documentation generators — in a single holiday break would never have happened if I had typed every line by hand.
+                </p>
+
+                <p>
+                    At the same time, letting an AI "just code" without experienced industrial guidance falls apart almost immediately. Out of the box, an LLM does not naturally care about OB1 scan-cycle budgets, why <code>Variant</code> parameters and recursion do not belong in deterministic PLC libraries, how PLCSIM Advanced handles Cycle 0 single-stepping, or why fail-safe F-CPU logic must always stop at a human safety gate.
+                </p>
+
+                <p>
+                    So instead of treating AI as a magic autopilot, we worked like a senior engineer mentoring a very fast, tireless junior developer: I defined the architecture, pushed back when something violated real-world PLC practices, tested everything against real TIA Portal and PLCSIM Advanced behavior, and fed every discovery back into the rules and tests.
+                </p>
+
+                <!-- DRAWING 1: Mentor + Gemini Vibe-Coding Loop -->
+                <figure class="article-figure">
+                    <div class="article-svg-frame">
+                        <svg viewBox="0 0 760 278" class="article-svg" role="img" aria-label="Diagram of the Human Mentor plus Gemini AI engineering loop: Human Mentor defines architecture, standards, and safety gates; Gemini AI writes code, harnesses, and docs; Automated Reality Check runs compliance linting and PLCSIM Advanced unit tests and feeds pass/fail results back">
+                            <defs>
+                                <pattern id="blog-dots-1" width="18" height="18" patternUnits="userSpaceOnUse">
+                                    <circle cx="2" cy="2" r="0.9" fill="var(--border-color)" />
+                                </pattern>
+                            </defs>
+                            <rect width="760" height="278" rx="12" fill="var(--bg-dark)"/>
+                            <rect width="760" height="278" rx="12" fill="url(#blog-dots-1)" opacity="0.65"/>
+
+                            <!-- Title strip -->
+                            <text x="24" y="30" font-family="JetBrains Mono, monospace" font-size="12" font-weight="700" fill="var(--accent-cyan-light)">THE VIBE-CODING LOOP · MENTOR + AI + DETERMINISTIC TESTS</text>
+
+                            <!-- Box 1: Human Mentor -->
+                            <rect x="24" y="50" width="214" height="150" rx="10" fill="var(--bg-card)" stroke="var(--accent-gold)" stroke-opacity="0.7" stroke-width="1.6"/>
+                            <rect x="24" y="50" width="214" height="32" rx="10" fill="var(--accent-gold-soft)"/>
+                            <text x="131" y="71" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="12.5" font-weight="700" fill="var(--accent-gold)">1. Human Mentor</text>
+                            <text x="40" y="106" font-family="Inter, sans-serif" font-size="13" font-weight="600" fill="var(--text-primary)">• Sets architecture &amp; scope</text>
+                            <text x="40" y="131" font-family="Inter, sans-serif" font-size="13" fill="var(--text-secondary)">• Enforces PLC standards</text>
+                            <text x="40" y="156" font-family="Inter, sans-serif" font-size="13" fill="var(--text-secondary)">• Reviews edge cases</text>
+                            <text x="40" y="181" font-family="Inter, sans-serif" font-size="13" fill="var(--text-secondary)">• Owns safety sign-off</text>
+
+                            <!-- Arrow 1 -> 2 -->
+                            <line x1="238" y1="125" x2="266" y2="125" stroke="var(--accent-cyan-light)" stroke-width="2.2"/>
+                            <polygon points="264,119 274,125 264,131" fill="var(--accent-cyan-light)"/>
+
+                            <!-- Box 2: Gemini AI -->
+                            <rect x="276" y="50" width="208" height="150" rx="10" fill="var(--bg-card)" stroke="var(--border-accent)" stroke-width="1.6"/>
+                            <rect x="276" y="50" width="208" height="32" rx="10" fill="var(--accent-cyan-soft)"/>
+                            <text x="380" y="71" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="12.5" font-weight="700" fill="var(--accent-cyan-light)">2. Gemini AI Partner</text>
+                            <text x="292" y="106" font-family="Inter, sans-serif" font-size="13" font-weight="600" fill="var(--text-primary)">• Writes SCL, Python, .NET</text>
+                            <text x="292" y="131" font-family="Inter, sans-serif" font-size="13" fill="var(--text-secondary)">• Follows skill templates</text>
+                            <text x="292" y="156" font-family="Inter, sans-serif" font-size="13" fill="var(--text-secondary)">• Generates test harnesses</text>
+                            <text x="292" y="181" font-family="Inter, sans-serif" font-size="13" fill="var(--text-secondary)">• Builds manuals &amp; docs</text>
+
+                            <!-- Arrow 2 -> 3 -->
+                            <line x1="484" y1="125" x2="512" y2="125" stroke="var(--accent-green)" stroke-width="2.2"/>
+                            <polygon points="510,119 520,125 510,131" fill="var(--accent-green)"/>
+
+                            <!-- Box 3: Reality Check -->
+                            <rect x="522" y="50" width="214" height="150" rx="10" fill="var(--bg-card)" stroke="var(--accent-green-border)" stroke-width="1.6"/>
+                            <rect x="522" y="50" width="214" height="32" rx="10" fill="var(--accent-green-soft)"/>
+                            <text x="629" y="71" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="12.5" font-weight="700" fill="var(--accent-green)">3. Reality Check</text>
+                            <text x="538" y="106" font-family="Inter, sans-serif" font-size="13" font-weight="600" fill="var(--text-primary)">• Automated Style Audit</text>
+                            <text x="538" y="131" font-family="Inter, sans-serif" font-size="13" fill="var(--text-secondary)">• PLCSIM Advanced runs</text>
+                            <text x="538" y="156" font-family="Inter, sans-serif" font-size="13" fill="var(--text-secondary)">• Real Cycle-0 behavior</text>
+                            <text x="538" y="181" font-family="Inter, sans-serif" font-size="13" fill="var(--text-secondary)">• Pass / Fail evidence</text>
+
+                            <!-- Feedback Loop Path along bottom -->
+                            <path d="M 629 200 L 629 242 L 131 242 L 131 208" fill="none" stroke="var(--accent-cyan-light)" stroke-width="2" stroke-dasharray="6 4"/>
+                            <polygon points="125,212 131,201 137,212" fill="var(--accent-cyan-light)"/>
+                            <rect x="244" y="226" width="272" height="30" rx="15" fill="var(--bg-card)" stroke="var(--border-accent)" stroke-width="1.3"/>
+                            <text x="380" y="245.5" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11.5" font-weight="700" fill="var(--accent-cyan-light)">Feedback Loop: Fix · Refine · Retest</text>
+                        </svg>
+                    </div>
+                    <figcaption>Drawing 1: Why vibe-coding worked here — domain experience sets the rails, AI accelerates the implementation, and real PLC simulation tests verify every change.</figcaption>
+                </figure>
+
+                <h2>The Three Pieces That Came Together</h2>
+
+                <p>
+                    What started as a single idea quickly turned into three focused repositories, each solving a concrete link in the chain.
+                </p>
+
+                <div class="article-repo-grid">
+                    <div class="article-repo-card">
+                        <div class="article-repo-head">
+                            <span class="article-step-badge">Piece 1</span>
+                            <h3><a href="https://github.com/LasseHedeby/siemens-simatic-agentic-skills" target="_blank" rel="noopener noreferrer">siemens-simatic-agentic-skills</a></h3>
+                        </div>
+                        <p>
+                            The brain and guardrails. Instead of pasting huge prompts every time, it organizes Siemens programming style guides, functional safety precedence, WinCC Unified rules, and SIMATIC Clean Code into a 3-layer progressive-disclosure setup — backed by a Python compliance auditor and an optional live TIA Portal MCP bridge.
+                        </p>
+                    </div>
+
+                    <div class="article-repo-card">
+                        <div class="article-repo-head">
+                            <span class="article-step-badge article-step-green">Piece 2</span>
+                            <h3><a href="https://github.com/LasseHedeby/TiaUnitTest" target="_blank" rel="noopener noreferrer">TiaUnitTest (<code>tiaut</code>)</a></h3>
+                        </div>
+                        <p>
+                            The automated test bench. Because S7-PLCSIM Advanced only runs on Windows while a lot of dev/CI and AI tooling runs on Linux or macOS, <code>TiaUnitTest</code> splits them cleanly over TLS gRPC. You write YAML or <code>pytest</code> suites, auto-generate isolated SCL test harnesses, and step real virtual S7-1500 / S7-1200 G2 CPUs deterministically cycle by cycle.
+                        </p>
+                    </div>
+
+                    <div class="article-repo-card">
+                        <div class="article-repo-head">
+                            <span class="article-step-badge article-step-gold">Piece 3</span>
+                            <h3><a href="https://github.com/LasseHedeby/simatic-protobuf" target="_blank" rel="noopener noreferrer">simatic-protobuf (<code>LProto</code>)</a></h3>
+                        </div>
+                        <p>
+                            The stress test — and the first of many planned SIMATIC libraries. Encoding and decoding binary <strong>Protocol Buffers (proto3)</strong> in pure SCL without <code>Variant</code>, recursion, or dynamic memory is genuinely tricky. Testing the AI skills and <code>TiaUnitTest</code> on <code>LProto</code> immediately revealed what worked and where the tooling needed sharpening.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- DRAWING 2: How the 3 Projects Connect End-to-End -->
+                <figure class="article-figure">
+                    <div class="article-svg-frame">
+                        <svg viewBox="0 0 760 250" class="article-svg" role="img" aria-label="End-to-end blueprint showing how siemens-simatic-agentic-skills produces pure SCL code in simatic-protobuf LProto, which is verified by TiaUnitTest over gRPC in S7-PLCSIM Advanced to produce verified TIA Portal libraries and Shift+F1 docs">
+                            <defs>
+                                <pattern id="blog-dots-2" width="18" height="18" patternUnits="userSpaceOnUse">
+                                    <circle cx="2" cy="2" r="0.9" fill="var(--border-color)" />
+                                </pattern>
+                            </defs>
+                            <rect width="760" height="250" rx="12" fill="var(--bg-dark)"/>
+                            <rect width="760" height="250" rx="12" fill="url(#blog-dots-2)" opacity="0.65"/>
+
+                            <text x="24" y="30" font-family="JetBrains Mono, monospace" font-size="12" font-weight="700" fill="var(--accent-cyan-light)">HOW THE THREE CHRISTMAS REPOS FIT TOGETHER</text>
+
+                            <!-- Stage 1 -->
+                            <rect x="24" y="54" width="164" height="128" rx="10" fill="var(--bg-card)" stroke="var(--border-accent)" stroke-width="1.5"/>
+                            <text x="106" y="80" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700" fill="var(--accent-cyan-light)">GUARDRAILS</text>
+                            <text x="106" y="108" text-anchor="middle" font-family="Inter, sans-serif" font-size="14" font-weight="700" fill="var(--text-primary)">Agentic Skills</text>
+                            <text x="106" y="132" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11" fill="var(--text-secondary)">Rules + Templates</text>
+                            <text x="106" y="152" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11" fill="var(--text-secondary)">Audit CLI + MCP</text>
+
+                            <!-- Arrow -->
+                            <line x1="188" y1="118" x2="212" y2="118" stroke="var(--accent-cyan-light)" stroke-width="2.2"/>
+                            <polygon points="210,112 220,118 210,124" fill="var(--accent-cyan-light)"/>
+
+                            <!-- Stage 2 -->
+                            <rect x="222" y="54" width="164" height="128" rx="10" fill="var(--bg-card)" stroke="var(--border-color)" stroke-width="1.5"/>
+                            <text x="304" y="80" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700" fill="var(--accent-gold)">REAL WORKLOAD</text>
+                            <text x="304" y="108" text-anchor="middle" font-family="Inter, sans-serif" font-size="14" font-weight="700" fill="var(--text-primary)">LProto Library</text>
+                            <text x="304" y="132" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11" fill="var(--text-secondary)">Pure SCL Proto3</text>
+                            <text x="304" y="152" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11" fill="var(--text-secondary)">PLCopen Async</text>
+
+                            <!-- Arrow -->
+                            <line x1="386" y1="118" x2="410" y2="118" stroke="var(--accent-green)" stroke-width="2.2"/>
+                            <polygon points="408,112 418,118 408,124" fill="var(--accent-green)"/>
+
+                            <!-- Stage 3 -->
+                            <rect x="420" y="54" width="164" height="128" rx="10" fill="var(--bg-card)" stroke="var(--accent-green-border)" stroke-width="1.5"/>
+                            <text x="502" y="80" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700" fill="var(--accent-green)">VERIFICATION</text>
+                            <text x="502" y="108" text-anchor="middle" font-family="Inter, sans-serif" font-size="14" font-weight="700" fill="var(--text-primary)">TiaUnitTest</text>
+                            <text x="502" y="132" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11" fill="var(--text-secondary)">YAML / pytest</text>
+                            <text x="502" y="152" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11" fill="var(--text-secondary)">PLCSIM Adv gRPC</text>
+
+                            <!-- Arrow -->
+                            <line x1="584" y1="118" x2="608" y2="118" stroke="var(--accent-green)" stroke-width="2.2"/>
+                            <polygon points="606,112 616,118 606,124" fill="var(--accent-green)"/>
+
+                            <!-- Stage 4 -->
+                            <rect x="618" y="54" width="118" height="128" rx="10" fill="var(--accent-green-soft)" stroke="var(--accent-green-border)" stroke-width="1.6"/>
+                            <text x="677" y="84" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700" fill="var(--accent-green)">OUTCOME</text>
+                            <text x="677" y="114" text-anchor="middle" font-family="Inter, sans-serif" font-size="13.5" font-weight="700" fill="var(--text-primary)">Verified</text>
+                            <text x="677" y="136" text-anchor="middle" font-family="Inter, sans-serif" font-size="13.5" font-weight="700" fill="var(--text-primary)">PLC Code</text>
+                            <text x="677" y="160" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10.5" fill="var(--text-secondary)">+ Shift+F1 Docs</text>
+
+                            <!-- Bottom caption strip inside SVG -->
+                            <rect x="24" y="202" width="712" height="30" rx="6" fill="var(--bg-surface-alt)" stroke="var(--border-color)" stroke-width="1"/>
+                            <text x="380" y="221.5" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11.5" fill="var(--text-secondary)">Linux / Windows / macOS Dev &amp; CI  ↔  Windows PLCSIM Advanced Simulation Host</text>
+                        </svg>
+                    </div>
+                    <figcaption>Drawing 2: The complete workflow — rules guide the AI, LProto exercises real SCL complexity, and TiaUnitTest verifies behavior against PLCSIM Advanced.</figcaption>
+                </figure>
+
+                <h2>What Can This Actually Be Used For?</h2>
+
+                <p>
+                    It is easy for side projects like this to sound abstract, so here is what this setup is actually good for in everyday industrial automation work:
+                </p>
+
+                <!-- DRAWING 3: Before vs After Workflow Comparison -->
+                <figure class="article-figure">
+                    <div class="article-svg-frame">
+                        <svg viewBox="0 0 760 244" class="article-svg" role="img" aria-label="Comparison graphic between traditional PLC workflow with manual boilerplate and late commissioning surprises versus an agentic AI plus automated unit-testing workflow with early verification and cleaner commissioning">
+                            <rect width="760" height="244" rx="12" fill="var(--bg-dark)"/>
+
+                            <!-- Left Column: Traditional -->
+                            <rect x="20" y="20" width="350" height="204" rx="10" fill="var(--bg-card)" stroke="var(--border-color)" stroke-width="1.4"/>
+                            <text x="40" y="48" font-family="JetBrains Mono, monospace" font-size="12" font-weight="700" fill="var(--text-muted)">TRADITIONAL WORKFLOW</text>
+                            <line x1="40" y1="60" x2="350" y2="60" stroke="var(--border-color)" stroke-width="1"/>
+                            <text x="40" y="90" font-family="Inter, sans-serif" font-size="13.5" fill="var(--text-secondary)">1. Hand-write repetitive FB / UDT boilerplate</text>
+                            <text x="40" y="122" font-family="Inter, sans-serif" font-size="13.5" fill="var(--text-secondary)">2. Spot style &amp; clean-code drift late</text>
+                            <text x="40" y="154" font-family="Inter, sans-serif" font-size="13.5" fill="var(--text-secondary)">3. Click watch tables manually in TIA</text>
+                            <text x="40" y="186" font-family="Inter, sans-serif" font-size="13.5" fill="var(--text-secondary)">4. Catch regressions during FAT / on site</text>
+
+                            <!-- Right Column: Agentic + Unit Tested -->
+                            <rect x="390" y="20" width="350" height="204" rx="10" fill="var(--bg-card)" stroke="var(--accent-green-border)" stroke-width="1.6"/>
+                            <rect x="390" y="20" width="350" height="40" rx="10" fill="var(--accent-green-soft)"/>
+                            <text x="410" y="45" font-family="JetBrains Mono, monospace" font-size="12" font-weight="700" fill="var(--accent-green)">AGENTIC AI + AUTOMATED TESTING</text>
+                            <text x="410" y="90" font-family="Inter, sans-serif" font-size="13.5" font-weight="600" fill="var(--text-primary)">1. Mentor guides AI using Siemens standards</text>
+                            <text x="410" y="122" font-family="Inter, sans-serif" font-size="13.5" font-weight="600" fill="var(--text-primary)">2. Instant CLI audit on every block edit</text>
+                            <text x="410" y="154" font-family="Inter, sans-serif" font-size="13.5" font-weight="600" fill="var(--text-primary)">3. Automated PLCSIM Cycle-0 unit tests</text>
+                            <text x="410" y="186" font-family="Inter, sans-serif" font-size="13.5" font-weight="600" fill="var(--accent-cyan-light)">4. Ship cleaner libraries before hardware FAT</text>
+                        </svg>
+                    </div>
+                    <figcaption>Drawing 3: Shifting verification left — catching subtle PLC logic, edge-case, and style issues automatically long before commissioning.</figcaption>
+                </figure>
+
+                <div class="use-case-grid">
+                    <div class="use-case-card">
+                        <h4><i class="fa-solid fa-cubes"></i> Building Reusable PLC Libraries</h4>
+                        <p>Drafting clean, well-structured SCL function blocks, UDTs, error codes, and even TIA Portal <code>Shift+F1</code> documentation in hours instead of weeks — without sacrificing coding standards.</p>
+                    </div>
+                    <div class="use-case-card">
+                        <h4><i class="fa-solid fa-vial-circle-check"></i> Repeatable Regression Testing</h4>
+                        <p>Whenever you refactor a valve block, state machine, or protocol encoder, run an entire YAML or <code>pytest</code> suite against PLCSIM Advanced automatically to prove nothing broke.</p>
+                    </div>
+                    <div class="use-case-card">
+                        <h4><i class="fa-solid fa-clipboard-check"></i> Continuous Standards Compliance</h4>
+                        <p>Turn company naming conventions, Siemens Style Guides, and pre-SAT hygiene checks (like lingering <code>_TESTING</code> DBs or <code>TODO</code> overrides) into automatic checks instead of manual reviews.</p>
+                    </div>
+                    <div class="use-case-card">
+                        <h4><i class="fa-solid fa-user-shield"></i> Safe Human-Led Acceleration</h4>
+                        <p>Keep certified engineers firmly in charge of machine architecture and functional safety (F-CPU), while letting AI accelerate the deterministic, well-tested building blocks around it.</p>
+                    </div>
+                </div>
+
+                <h2>What I Learned — And What Comes Next</h2>
+
+                <p>
+                    The biggest surprise of the holidays wasn't that Gemini could write decent SCL or Python — it was how quickly the quality jumped once the AI had <strong>both</strong> clear rules (<em>what good SIMATIC code looks like</em>) <strong>and</strong> an objective test runner (<em>did this block actually pass inside PLCSIM Advanced?</em>).
+                </p>
+
+                <p>
+                    When an AI has to satisfy a strict linter and real PLC scan-cycle assertions, "vibe-coding" stops feeling like guesswork and starts feeling like a supercharged engineering workbench. You still need the domain experience to ask the right questions, spot architectural traps, and verify the edge cases — arguably more than ever — because you are reviewing and steering much faster.
+                </p>
+
+                <p>
+                    All three projects are still early and actively evolving, and <code>LProto</code> is just the first of several SIMATIC libraries I want to build and test through this workflow. Everything is published openly on GitHub if you want to explore, try it out, break it, or share ideas.
+                </p>
+
+                <!-- Links to the 3 Repos -->
+                <div class="article-links-box">
+                    <h3>Explore the Projects Mentioned</h3>
+                    <div class="article-links-row">
+                        <a href="https://github.com/LasseHedeby/siemens-simatic-agentic-skills" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">
+                            <i class="fa-brands fa-github"></i> siemens-simatic-agentic-skills
+                        </a>
+                        <a href="https://github.com/LasseHedeby/TiaUnitTest" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">
+                            <i class="fa-brands fa-github"></i> TiaUnitTest (tiaut)
+                        </a>
+                        <a href="https://github.com/LasseHedeby/simatic-protobuf" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">
+                            <i class="fa-brands fa-github"></i> simatic-protobuf (LProto)
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Bottom Article Footer / Author Card -->
+                <div class="article-footer-card">
+                    <img src="../assets/portrait.png" alt="Portrait of Lasse Hamer Hedeby" class="article-footer-avatar" width="64" height="64">
+                    <div>
+                        <h4>Written by Lasse Hamer Hedeby</h4>
+                        <p>Automation engineer based in Denmark tinkering with Siemens SIMATIC, Agentic AI, OT security, and open-source industrial tooling. Thoughts or feedback? Say hi on <a href="https://github.com/LasseHedeby" target="_blank" rel="noopener noreferrer">GitHub</a>, <a href="https://linkedin.com/in/lasse-hamer-hedeby" target="_blank" rel="noopener noreferrer">LinkedIn</a>, or <a href="mailto:lasse@hedeby.net">email</a>.</p>
+                    </div>
+                </div>
+
+                <div class="article-back-row">
+                    <a href="index.html" class="oss-card-link"><i class="fa-solid fa-arrow-left"></i> Back to all blog posts</a>
+                    <a href="../index.html" class="oss-card-link">Back to hedeby.net <i class="fa-solid fa-house"></i></a>
+                </div>
+            </div>
+        </article>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <p>&copy; 2026 Lasse Hamer Hedeby · Built with plain HTML, CSS &amp; JS.</p>
+            <div class="footer-links">
+                <a href="../index.html"><i class="fa-solid fa-house"></i> Home</a>
+                <a href="index.html"><i class="fa-solid fa-pen-nib"></i> Blog</a>
+                <a href="../cv.html"><i class="fa-regular fa-file-lines"></i> CV</a>
+                <a href="https://github.com/LasseHedeby" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github"></i> GitHub</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Floating Button -->
+    <button type="button" class="back-to-top" id="back-to-top" aria-label="Back to top" title="Back to top">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <script src="../script.js?v=6"></script>
+    <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "6048a93f43214aa7a583824ce52a9a93"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

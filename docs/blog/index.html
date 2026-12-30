@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Engineering blog and personal notes by Lasse Hamer Hedeby — Agentic AI for Siemens SIMATIC PLCs, open-source PLC unit testing, deterministic SCL libraries, and automation experiments.">
+    <meta name="author" content="Lasse Hamer Hedeby">
+    <meta name="theme-color" content="#0b1320" id="theme-color-meta">
+    <link rel="canonical" href="https://hedeby.net/blog/">
+
+    <!-- Open Graph / Social Preview -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://hedeby.net/blog/">
+    <meta property="og:title" content="Blog — Lasse Hamer Hedeby | Automation &amp; Industrial AI Notes">
+    <meta property="og:description" content="Personal engineering notes on Agentic AI PLC development, Siemens SIMATIC SCL libraries, PLC unit testing, and open-source automation.">
+    <meta property="og:image" content="https://hedeby.net/assets/blog-christmas-plc-hero.jpg">
+
+    <title>Blog — Lasse Hamer Hedeby | Automation &amp; Industrial AI Notes</title>
+
+    <!-- Prevent flash of wrong theme before CSS renders -->
+    <script>
+        (function () {
+            try {
+                var stored = localStorage.getItem('hedeby-theme');
+                var prefersLight = window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches;
+                var theme = stored || (prefersLight ? 'light' : 'dark');
+                document.documentElement.setAttribute('data-theme', theme);
+                var meta = document.getElementById('theme-color-meta');
+                if (meta) meta.setAttribute('content', theme === 'light' ? '#f8fafc' : '#0b1320');
+            } catch (e) {}
+        })();
+    </script>
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="../assets/favicon.ico" />
+    <link rel="stylesheet" href="../styles.css?v=6">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="page-blog">
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <!-- Navigation Bar -->
+    <header class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="../index.html" class="nav-logo">
+                <span class="logo-accent">&lt;</span>Lasse Hedeby<span class="logo-accent">/&gt;</span>
+            </a>
+
+            <nav class="nav-menu" id="nav-menu" aria-label="Primary navigation">
+                <a href="../index.html#agentic-plc" class="nav-link">Agentic PLC</a>
+                <a href="../index.html#plc-libraries" class="nav-link">PLC Libraries</a>
+                <a href="../index.html#projects" class="nav-link">Projects</a>
+                <a href="index.html" class="nav-link active">Blog</a>
+                <a href="../index.html#about" class="nav-link">About</a>
+                <a href="../cv.html" class="nav-link nav-link-cv">CV <i class="fa-solid fa-arrow-right"></i></a>
+            </nav>
+
+            <div class="nav-controls">
+                <button
+                    type="button"
+                    class="theme-toggle"
+                    id="theme-toggle"
+                    aria-label="Switch to light mode"
+                    aria-pressed="false"
+                    title="Toggle light / dark mode"
+                >
+                    <span class="theme-toggle-track" aria-hidden="true">
+                        <i class="fa-solid fa-moon theme-icon-moon"></i>
+                        <i class="fa-solid fa-sun theme-icon-sun"></i>
+                    </span>
+                    <span class="theme-toggle-label" id="theme-toggle-label">Dark</span>
+                </button>
+
+                <button
+                    type="button"
+                    class="mobile-toggle"
+                    id="mobile-toggle"
+                    aria-label="Toggle navigation"
+                    aria-expanded="false"
+                    aria-controls="nav-menu"
+                >
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main id="main-content">
+        <!-- Blog Header -->
+        <section class="hero blog-hero">
+            <div class="hero-grid-bg" aria-hidden="true"></div>
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <div class="cv-breadcrumb">
+                        <a href="../index.html"><i class="fa-solid fa-arrow-left"></i> Back to hedeby.net</a>
+                        <span aria-hidden="true">/</span>
+                        <span>Blog</span>
+                    </div>
+                    <h1 class="hero-title">Blog &amp; Engineering Notes</h1>
+                    <p class="hero-description">
+                        Informal write-ups on the things I build and learn — bringing Agentic AI, automated unit testing, and modern software workflows into Siemens SIMATIC PLC engineering, plus occasional OT security and home-lab experiments.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Articles List -->
+        <section class="section blog-list-section">
+            <div class="container">
+                <div class="blog-grid">
+                    <!-- Featured First Article -->
+                    <article class="blog-card blog-card-featured">
+                        <a href="christmas-agentic-plc-workflow.html" class="blog-card-thumb" aria-label="Read article: What I Built Over the Christmas Holidays">
+                            <img src="../assets/blog-christmas-plc-hero.jpg" alt="Illustrated winter holiday engineering workbench with a PLC controller, laptop, AI neural spark, and coffee mug" loading="lazy">
+                        </a>
+                        <div class="blog-card-body">
+                            <div class="blog-meta">
+                                <span><i class="fa-regular fa-calendar"></i> December 30, 2026</span>
+                                <span><i class="fa-regular fa-clock"></i> ~6 min read</span>
+                                <span class="oss-pill oss-pill-ai">First Post</span>
+                            </div>
+                            <h2>
+                                <a href="christmas-agentic-plc-workflow.html">
+                                    What I Built Over the Christmas Holidays: Vibe-Coding an Agentic AI Workflow for Siemens SIMATIC PLCs
+                                </a>
+                            </h2>
+                            <p class="blog-excerpt">
+                                Over the Christmas break I finally turned a long-brewing idea into three connected open-source projects — an AI skills framework, a cross-platform PLCSIM Advanced unit tester, and a pure-SCL Protocol Buffers library. Here is what it is, what it can be used for, and what it feels like to vibe-code industrial tooling with Gemini while acting as mentor and tester.
+                            </p>
+                            <div class="deliverable-tech blog-tags">
+                                <span>Agentic AI</span><span>Siemens SIMATIC</span><span>TiaUnitTest</span><span>LProto</span><span>Vibe-Coding</span>
+                            </div>
+                            <a href="christmas-agentic-plc-workflow.html" class="btn btn-primary btn-sm blog-read-btn">
+                                Read Article <i class="fa-solid fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <p>&copy; 2026 Lasse Hamer Hedeby · Built with plain HTML, CSS &amp; JS.</p>
+            <div class="footer-links">
+                <a href="../index.html"><i class="fa-solid fa-house"></i> Home</a>
+                <a href="../cv.html"><i class="fa-regular fa-file-lines"></i> CV</a>
+                <a href="https://github.com/LasseHedeby" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github"></i> GitHub</a>
+                <a href="https://linkedin.com/in/lasse-hamer-hedeby" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-linkedin"></i> LinkedIn</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Floating Button -->
+    <button type="button" class="back-to-top" id="back-to-top" aria-label="Back to top" title="Back to top">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <script src="../script.js?v=6"></script>
+    <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "6048a93f43214aa7a583824ce52a9a93"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

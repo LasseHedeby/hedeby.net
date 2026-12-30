@@ -11,7 +11,7 @@ Source repository for [**hedeby.net**](https://hedeby.net) — the personal webs
 
 ## Highlights
 
-- **Personal & Project-First Structure:** Focused on Lasse's open-source work rather than a corporate advisory pitch, with the full Personal CV moved onto its own dedicated page (`docs/cv.html`).
+- **Personal & Project-First Structure:** Focused on Lasse's open-source work rather than a corporate advisory pitch, with an engineering blog (`docs/blog/`) and the full Personal CV moved onto its own dedicated page (`docs/cv.html`).
 - **Agentic AI PLC Development Section:** Dedicated showcase of the Siemens SIMATIC closed-loop AI + testing stack — [`siemens-simatic-agentic-skills`](https://github.com/LasseHedeby/siemens-simatic-agentic-skills) and [`TiaUnitTest`](https://github.com/LasseHedeby/TiaUnitTest) (`tiaut`).
 - **Siemens SIMATIC PLC Libraries Catalog:** Dedicated extensible section for pure-SCL S7-1500 libraries, starting with [`simatic-protobuf`](https://github.com/LasseHedeby/simatic-protobuf) (`LProto`) and its online docs, PDF manual, and native TIA Portal `Shift+F1` help bundle.
 - **Other Open-Source Projects:** Highlights [`machinery-logging-platform`](https://github.com/LasseHedeby/machinery-logging-platform) (EU 2023/1230 & prEN 50742 PoC) and [`ha-christmas-story-2024`](https://github.com/LasseHedeby/ha-christmas-story-2024).
@@ -27,10 +27,14 @@ hedeby.net/
 ├── docs/                   # GitHub Pages publishing root (hedeby.net)
 │   ├── index.html          # Personal homepage & open-source project hub
 │   ├── cv.html             # Dedicated Personal CV page (print-ready PDF)
+│   ├── blog/               # Personal engineering blog & articles
+│   │   ├── index.html      # Blog index page
+│   │   └── christmas-agentic-plc-workflow.html
 │   ├── styles.css          # Dark/Light theme tokens, responsive layout, print CSS
 │   ├── script.js           # Theme switcher, nav/scroll state, filtering, print trigger
 │   ├── CNAME               # Custom domain configuration (hedeby.net)
-│   └── assets/             # Deployed favicon and archived graphic assets
+│   ├── .nojekyll           # Direct static publishing on GitHub Pages
+│   └── assets/             # Portrait, project logos, blog illustrations, favicon
 ├── Assets/                 # Source/archive graphic assets (not served by Pages)
 ├── LICENSE                 # MIT License (website source code)
 ├── .gitignore              # Local OS/editor ignores

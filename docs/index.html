@@ -70,7 +70,7 @@
 
     <!-- Favicon -->
     <link rel="icon" type="image/x-icon" href="assets/favicon.ico" />
-    <link rel="stylesheet" href="styles.css?v=5">
+    <link rel="stylesheet" href="styles.css?v=6">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
@@ -90,6 +90,7 @@
                 <a href="#agentic-plc" class="nav-link">Agentic PLC</a>
                 <a href="#plc-libraries" class="nav-link">PLC Libraries</a>
                 <a href="#projects" class="nav-link">Projects</a>
+                <a href="blog/index.html" class="nav-link">Blog</a>
                 <a href="#about" class="nav-link">About</a>
                 <a href="cv.html" class="nav-link nav-link-cv">CV <i class="fa-solid fa-arrow-right"></i></a>
             </nav>
@@ -837,6 +838,51 @@
             </div>
         </section>
 
+        <!-- Latest from the Blog Section -->
+        <section class="section home-blog-section" id="blog">
+            <div class="container">
+                <div class="section-header section-header-row">
+                    <div>
+                        <span class="section-tag">Blog &amp; Notes</span>
+                        <h2 class="section-title">Latest Write-Up</h2>
+                        <p class="section-description">
+                            Behind the scenes of my open-source projects, industrial AI experiments, and lessons learned along the way.
+                        </p>
+                    </div>
+                    <a href="blog/index.html" class="btn btn-outline section-cta">
+                        <i class="fa-solid fa-pen-nib"></i> All Blog Posts
+                    </a>
+                </div>
+
+                <article class="blog-card blog-card-featured">
+                    <a href="blog/christmas-agentic-plc-workflow.html" class="blog-card-thumb" aria-label="Read article: What I Built Over the Christmas Holidays">
+                        <img src="assets/blog-christmas-plc-hero.jpg" alt="Illustrated winter holiday engineering workbench with a PLC controller, laptop, AI neural spark, and coffee mug" loading="lazy">
+                    </a>
+                    <div class="blog-card-body">
+                        <div class="blog-meta">
+                            <span><i class="fa-regular fa-calendar"></i> December 30, 2026</span>
+                            <span><i class="fa-regular fa-clock"></i> ~6 min read</span>
+                            <span class="oss-pill oss-pill-ai">New Article</span>
+                        </div>
+                        <h3>
+                            <a href="blog/christmas-agentic-plc-workflow.html">
+                                What I Built Over the Christmas Holidays: Vibe-Coding an Agentic AI Workflow for Siemens SIMATIC PLCs
+                            </a>
+                        </h3>
+                        <p class="blog-excerpt">
+                            How I turned a long-brewing idea into three connected open-source repos — AI guardrails, a cross-platform PLCSIM Advanced unit tester, and a pure-SCL Protobuf library — with Gemini doing the heavy lifting while I acted as mentor and tester.
+                        </p>
+                        <div class="deliverable-tech blog-tags">
+                            <span>Agentic AI</span><span>Siemens SIMATIC</span><span>TiaUnitTest</span><span>LProto</span><span>Vibe-Coding</span>
+                        </div>
+                        <a href="blog/christmas-agentic-plc-workflow.html" class="btn btn-primary btn-sm blog-read-btn">
+                            Read Article <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </article>
+            </div>
+        </section>
+
         <!-- Personal About, CV Pointer & Simple Connect Section -->
         <section class="section about-personal-section" id="about">
             <div class="container">
@@ -888,6 +934,7 @@
         <div class="container footer-container">
             <p>&copy; 2026 Lasse Hamer Hedeby · Built with plain HTML, CSS &amp; JS.</p>
             <div class="footer-links">
+                <a href="blog/index.html"><i class="fa-solid fa-pen-nib"></i> Blog</a>
                 <a href="cv.html"><i class="fa-regular fa-file-lines"></i> CV</a>
                 <a href="https://github.com/LasseHedeby" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github"></i> GitHub</a>
                 <a href="https://linkedin.com/in/lasse-hamer-hedeby" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-linkedin"></i> LinkedIn</a>
@@ -901,7 +948,7 @@
         <i class="fa-solid fa-arrow-up"></i>
     </button>
 
-    <script src="script.js?v=5"></script>
+    <script src="script.js?v=6"></script>
     <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "6048a93f43214aa7a583824ce52a9a93"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>
